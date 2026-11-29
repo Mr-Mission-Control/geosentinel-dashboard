@@ -3,7 +3,7 @@
   "degraded": false,
   "used_in_index": false,
   "label": "official CNEOS catalog context, not a forecast; not used in the hazard index",
-  "collected_at": "2026-11-29T13:19:52Z",
+  "collected_at": "2026-11-29T21:45:32Z",
   "home": {
     "name": "Rogers, AR",
     "lat": 36.332,
@@ -33,9 +33,26 @@
     },
     "window_days": 60,
     "dist_max_au": 0.05,
-    "count": 26,
-    "reported_count": 26,
+    "count": 28,
+    "reported_count": 28,
     "items": [
+      {
+        "des": "2026 WJ4",
+        "name": "(2026 WJ4)",
+        "time_utc": "2026-11-30T02:22:00Z",
+        "time_ct": "2026-11-29 20:22 CT",
+        "dist_au": 0.000735668549999123,
+        "dist_ld": 0.2863018954756121,
+        "dist_min_au": 0.000734910987688978,
+        "v_rel_km_s": 7.00988821133621,
+        "v_inf_km_s": 6.47262216015311,
+        "h": 31.49,
+        "diameter_km": 0.001788384771530535,
+        "diameter_sigma_km": null,
+        "diameter_source": "h_albedo_0.14",
+        "diameter_km_albedo_0.05": 0.0029925401008037487,
+        "diameter_km_albedo_0.25": 0.001338304618158251
+      },
       {
         "des": "2025 CP1",
         "name": "(2025 CP1)",
@@ -52,6 +69,23 @@
         "diameter_source": "h_albedo_0.14",
         "diameter_km_albedo_0.05": 0.010716179479845862,
         "diameter_km_albedo_0.25": 0.004792421155204737
+      },
+      {
+        "des": "2026 WK4",
+        "name": "(2026 WK4)",
+        "time_utc": "2026-12-01T18:05:00Z",
+        "time_ct": "2026-12-01 12:05 CT",
+        "dist_au": 0.0191281156626436,
+        "dist_ld": 7.4441346868751355,
+        "dist_min_au": 0.0189674751297644,
+        "v_rel_km_s": 14.4947015123572,
+        "v_inf_km_s": 14.4850881583746,
+        "h": 26.261,
+        "diameter_km": 0.019872887000700876,
+        "diameter_sigma_km": null,
+        "diameter_source": "h_albedo_0.14",
+        "diameter_km_albedo_0.05": 0.033253700330630166,
+        "diameter_km_albedo_0.25": 0.014871506888539256
       },
       {
         "des": "2026 WK1",
@@ -126,17 +160,17 @@
         "name": "(2026 WG)",
         "time_utc": "2026-12-08T03:32:00Z",
         "time_ct": "2026-12-07 21:32 CT",
-        "dist_au": 0.0294448307109822,
-        "dist_ld": 11.459115446110571,
-        "dist_min_au": 0.0292734846382653,
-        "v_rel_km_s": 6.2541081956393,
-        "v_inf_km_s": 6.23962244007994,
-        "h": 25.291,
-        "diameter_km": 0.03106425646761564,
+        "dist_au": 0.0294517348784028,
+        "dist_ld": 11.461802357518163,
+        "dist_min_au": 0.0292894961558053,
+        "v_rel_km_s": 6.25558886651607,
+        "v_inf_km_s": 6.24110994655806,
+        "h": 25.206,
+        "diameter_km": 0.032304346737159303,
         "diameter_sigma_km": null,
         "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.05198044328091326,
-        "diameter_km_albedo_0.25": 0.02324636093533885
+        "diameter_km_albedo_0.05": 0.05405551119655536,
+        "diameter_km_albedo_0.25": 0.024174359518799756
       },
       {
         "des": "2016 NV",
@@ -158,19 +192,19 @@
       {
         "des": "2026 WB4",
         "name": "(2026 WB4)",
-        "time_utc": "2026-12-11T10:04:00Z",
-        "time_ct": "2026-12-11 04:04 CT",
-        "dist_au": 0.0182501794554683,
-        "dist_ld": 7.102466145762079,
-        "dist_min_au": 0.0176407398040869,
-        "v_rel_km_s": 3.22262214654523,
-        "v_inf_km_s": 3.17699522111008,
-        "h": 26.669,
-        "diameter_km": 0.01646876237015249,
+        "time_utc": "2026-12-11T17:02:00Z",
+        "time_ct": "2026-12-11 11:02 CT",
+        "dist_au": 0.0192377058279146,
+        "dist_ld": 7.48678415454996,
+        "dist_min_au": 0.018995177548951,
+        "v_rel_km_s": 3.0693202755706,
+        "v_inf_km_s": 3.02385863091349,
+        "h": 26.737,
+        "diameter_km": 0.015961031808788665,
         "diameter_sigma_km": null,
         "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.027557510323190336,
-        "diameter_km_albedo_0.25": 0.012324093274661158
+        "diameter_km_albedo_0.05": 0.0267079145933047,
+        "diameter_km_albedo_0.25": 0.011944142513577592
       },
       {
         "des": "2010 VQ",
@@ -691,6 +725,24 @@
         "diameter_km_albedo_0.25": 0.007772397020307574
       },
       {
+        "des": "2026 WM3",
+        "name": "(2026 WM3)",
+        "ip": 1.62e-05,
+        "ps_cum": -3.47,
+        "ps_max": -3.47,
+        "ts_max": 0.0,
+        "n_imp": 1,
+        "year_range": "2045-2045",
+        "last_obs": "2026-11-29",
+        "v_inf_km_s": 11.04,
+        "h": 23.06,
+        "diameter_km": 0.083,
+        "diameter_sigma_km": null,
+        "diameter_source": "jpl",
+        "diameter_km_albedo_0.05": 0.14522452971940533,
+        "diameter_km_albedo_0.25": 0.06494638409060575
+      },
+      {
         "des": "2023 DO",
         "name": "(2023 DO)",
         "ip": 0.000454910373,
@@ -743,24 +795,6 @@
         "diameter_source": "jpl",
         "diameter_km_albedo_0.05": 0.1014004725169571,
         "diameter_km_albedo_0.25": 0.04534766989970305
-      },
-      {
-        "des": "2023 BZ",
-        "name": "(2023 BZ)",
-        "ip": 3.818e-05,
-        "ps_cum": -3.62,
-        "ps_max": -3.62,
-        "ts_max": 0.0,
-        "n_imp": 1,
-        "year_range": "2026-2026",
-        "last_obs": "2023-02-01",
-        "v_inf_km_s": 8.25,
-        "h": 26.64,
-        "diameter_km": 0.016,
-        "diameter_sigma_km": null,
-        "diameter_source": "jpl",
-        "diameter_km_albedo_0.05": 0.027928009193825577,
-        "diameter_km_albedo_0.25": 0.012489785406726617
       }
     ],
     "note": "Impact probabilities are model estimates and can be uncertain by a factor of several. A listing is not a prediction that an impact will occur."
@@ -771,8 +805,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/fireball.api",
     "cneos": "https://cneos.jpl.nasa.gov/fireballs/",
     "signature": {
-      "version": "1.2",
-      "source": "NASA/JPL Fireball Data API"
+      "source": "NASA/JPL Fireball Data API",
+      "version": "1.2"
     },
     "count": 15,
     "reported_count": "15",
