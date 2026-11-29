@@ -5692,14 +5692,14 @@
   },
   "benton_county_ar_alerts": [
     {
-      "id": "nws:urn:oid:2.49.0.1.840.0.db9d96e4e83c9b2b8cd53f8c2b0f02363b0b35b6.001.1",
+      "id": "nws:urn:oid:2.49.0.1.840.0.ffb70ced057bc2b8d0524877d892c996c2f7a0cd.002.1",
       "title": "Wind Advisory: Benton; Carroll; Washington; Madison; Northern Crawford; Northern Franklin; North and Central Sebastian; Southern Crawfo",
       "event": "Wind Advisory",
       "severity": "Moderate",
       "urgency": "Expected",
-      "headline": "Wind Advisory issued November 28 at 10:54AM CST until November 29 at 6:00PM CST by NWS Tulsa OK",
-      "expires": "2026-11-28T23:00:00-06:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.db9d96e4e83c9b2b8cd53f8c2b0f02363b0b35b6.001.1",
+      "headline": "Wind Advisory issued November 28 at 9:51PM CST until November 29 at 6:00PM CST by NWS Tulsa OK",
+      "expires": "2026-11-29T14:00:00-06:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ffb70ced057bc2b8d0524877d892c996c2f7a0cd.002.1",
       "same": [
         "005007",
         "005015",
