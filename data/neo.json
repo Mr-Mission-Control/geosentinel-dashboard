@@ -3,7 +3,7 @@
   "degraded": false,
   "used_in_index": false,
   "label": "official CNEOS catalog context, not a forecast; not used in the hazard index",
-  "collected_at": "2026-12-05T20:33:54Z",
+  "collected_at": "2026-12-06T03:15:12Z",
   "home": {
     "name": "Rogers, AR",
     "lat": 36.332,
@@ -33,43 +33,9 @@
     },
     "window_days": 60,
     "dist_max_au": 0.05,
-    "count": 38,
-    "reported_count": 38,
+    "count": 37,
+    "reported_count": 37,
     "items": [
-      {
-        "des": "2026 WN4",
-        "name": "(2026 WN4)",
-        "time_utc": "2026-12-05T07:56:00Z",
-        "time_ct": "2026-12-05 01:56 CT",
-        "dist_au": 0.0171784243560228,
-        "dist_ld": 6.685368641108297,
-        "dist_min_au": 0.0170772304371427,
-        "v_rel_km_s": 6.5782808581746,
-        "v_inf_km_s": 6.55465992561818,
-        "h": 27.114,
-        "diameter_km": 0.013417171255484415,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.022451221717251658,
-        "diameter_km_albedo_0.25": 0.010040491587538853
-      },
-      {
-        "des": "2026 XH1",
-        "name": "(2026 XH1)",
-        "time_utc": "2026-12-05T16:19:00Z",
-        "time_ct": "2026-12-05 10:19 CT",
-        "dist_au": 0.0252231221082602,
-        "dist_ld": 9.816142975551042,
-        "dist_min_au": 0.0251222466766915,
-        "v_rel_km_s": 5.99110501578363,
-        "v_inf_km_s": 5.9734467895899,
-        "h": 26.447,
-        "diameter_km": 0.018241517455154958,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.030523896956103504,
-        "diameter_km_albedo_0.25": 0.013650701706409269
-      },
       {
         "des": "2026 XH",
         "name": "(2026 XH)",
@@ -307,6 +273,23 @@
         "diameter_source": "h_albedo_0.14",
         "diameter_km_albedo_0.05": 0.03948571247522339,
         "diameter_km_albedo_0.25": 0.017658547446922194
+      },
+      {
+        "des": "2026 XO1",
+        "name": "(2026 XO1)",
+        "time_utc": "2026-12-13T09:57:00Z",
+        "time_ct": "2026-12-13 03:57 CT",
+        "dist_au": 0.033405525723942,
+        "dist_ld": 13.00050863141467,
+        "dist_min_au": 0.0321024573540152,
+        "v_rel_km_s": 5.73578010480351,
+        "v_inf_km_s": 5.72185722832697,
+        "h": 26.647,
+        "diameter_km": 0.016636461645401387,
+        "diameter_sigma_km": null,
+        "diameter_source": "h_albedo_0.14",
+        "diameter_km_albedo_0.05": 0.027838124883349313,
+        "diameter_km_albedo_0.25": 0.012449587921059492
       },
       {
         "des": "2026 QQ8",
@@ -693,7 +676,7 @@
       "version": "2.0",
       "source": "NASA/JPL Sentry Data API"
     },
-    "catalog_count": 2265,
+    "catalog_count": 2266,
     "count": 15,
     "items": [
       {
