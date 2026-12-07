@@ -3,7 +3,7 @@
   "degraded": false,
   "used_in_index": false,
   "label": "official CNEOS catalog context, not a forecast; not used in the hazard index",
-  "collected_at": "2026-12-06T21:59:48Z",
+  "collected_at": "2026-12-07T03:26:50Z",
   "home": {
     "name": "Rogers, AR",
     "lat": 36.332,
@@ -28,65 +28,14 @@
     "api": "https://ssd-api.jpl.nasa.gov/cad.api",
     "cneos": "https://cneos.jpl.nasa.gov/ca/",
     "signature": {
-      "source": "NASA/JPL SBDB Close Approach Data API",
-      "version": "1.5"
+      "version": "1.5",
+      "source": "NASA/JPL SBDB Close Approach Data API"
     },
     "window_days": 60,
     "dist_max_au": 0.05,
-    "count": 39,
-    "reported_count": 39,
+    "count": 40,
+    "reported_count": 40,
     "items": [
-      {
-        "des": "2026 XH",
-        "name": "(2026 XH)",
-        "time_utc": "2026-12-06T13:29:00Z",
-        "time_ct": "2026-12-06 07:29 CT",
-        "dist_au": 0.00754605030051435,
-        "dist_ld": 2.936714508720192,
-        "dist_min_au": 0.00753261279903694,
-        "v_rel_km_s": 8.89502326168766,
-        "v_inf_km_s": 8.85523839590312,
-        "h": 26.865,
-        "diameter_km": 0.01504738258158044,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.025179087019946957,
-        "diameter_km_albedo_0.25": 0.011260430037596799
-      },
-      {
-        "des": "2026 XK",
-        "name": "(2026 XK)",
-        "time_utc": "2026-12-06T14:14:00Z",
-        "time_ct": "2026-12-06 08:14 CT",
-        "dist_au": 0.0163384700982802,
-        "dist_ld": 6.358481626426476,
-        "dist_min_au": 0.016291644751443,
-        "v_rel_km_s": 5.51089721234687,
-        "v_inf_km_s": 5.48122503506045,
-        "h": 27.79,
-        "diameter_km": 0.009827905301405588,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.016445231020496765,
-        "diameter_km_albedo_0.25": 0.0073545308935038
-      },
-      {
-        "des": "2023 XH3",
-        "name": "(2023 XH3)",
-        "time_utc": "2026-12-06T19:09:00Z",
-        "time_ct": "2026-12-06 13:09 CT",
-        "dist_au": 0.0478012298502166,
-        "dist_ld": 18.60291936116983,
-        "dist_min_au": 0.0115886736922763,
-        "v_rel_km_s": 16.4857689880392,
-        "v_inf_km_s": 16.482387494055,
-        "h": 27.02,
-        "diameter_km": 0.014010736426887006,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.023444446221362446,
-        "diameter_km_albedo_0.25": 0.010484675089160901
-      },
       {
         "des": "2026 XF1",
         "name": "(2026 XF1)",
@@ -120,6 +69,23 @@
         "diameter_source": "h_albedo_0.14",
         "diameter_km_albedo_0.05": 0.04420180240045662,
         "diameter_km_albedo_0.25": 0.019767646979086874
+      },
+      {
+        "des": "2026 XV1",
+        "name": "(2026 XV1)",
+        "time_utc": "2026-12-07T22:44:00Z",
+        "time_ct": "2026-12-07 16:44 CT",
+        "dist_au": 0.00193020495735049,
+        "dist_ld": 0.751182496446976,
+        "dist_min_au": 0.00192458804334466,
+        "v_rel_km_s": 10.9549614985797,
+        "v_inf_km_s": 10.8282203587449,
+        "h": 29.425,
+        "diameter_km": 0.004628720562938435,
+        "diameter_sigma_km": null,
+        "diameter_source": "h_albedo_0.14",
+        "diameter_km_albedo_0.05": 0.007745330938013785,
+        "diameter_km_albedo_0.25": 0.0034638172971262066
       },
       {
         "des": "2020 XC3",
@@ -205,6 +171,23 @@
         "diameter_source": "h_albedo_0.14",
         "diameter_km_albedo_0.05": 0.6339280645215296,
         "diameter_km_albedo_0.25": 0.28350124902300256
+      },
+      {
+        "des": "2026 XT1",
+        "name": "(2026 XT1)",
+        "time_utc": "2026-12-09T02:54:00Z",
+        "time_ct": "2026-12-08 20:54 CT",
+        "dist_au": 0.0383094101355535,
+        "dist_ld": 14.908965098990118,
+        "dist_min_au": 0.037627534023787,
+        "v_rel_km_s": 14.8735720690112,
+        "v_inf_km_s": 14.8688951495,
+        "h": 24.645,
+        "diameter_km": 0.041827409007069154,
+        "diameter_sigma_km": null,
+        "diameter_source": "h_albedo_0.14",
+        "diameter_km_albedo_0.05": 0.06999064225941223,
+        "diameter_km_albedo_0.25": 0.03130076677618304
       },
       {
         "des": "2026 WQ4",
@@ -341,6 +324,23 @@
         "diameter_source": "h_albedo_0.14",
         "diameter_km_albedo_0.05": 0.0031669410453458325,
         "diameter_km_albedo_0.25": 0.0014162990916255051
+      },
+      {
+        "des": "2026 XU1",
+        "name": "(2026 XU1)",
+        "time_utc": "2026-12-14T04:02:00Z",
+        "time_ct": "2026-12-13 22:02 CT",
+        "dist_au": 0.0177214336622906,
+        "dist_ld": 6.896692876248637,
+        "dist_min_au": 0.0170666097015883,
+        "v_rel_km_s": 9.40209429729734,
+        "v_inf_km_s": 9.38608918571168,
+        "h": 25.12,
+        "diameter_km": 0.03360941576052198,
+        "diameter_sigma_km": null,
+        "diameter_source": "h_albedo_0.14",
+        "diameter_km_albedo_0.05": 0.056239309363986204,
+        "diameter_km_albedo_0.25": 0.025150983749102723
       },
       {
         "des": "2026 WD5",
@@ -698,6 +698,23 @@
         "diameter_source": "h_albedo_0.14",
         "diameter_km_albedo_0.05": 0.06824015094011154,
         "diameter_km_albedo_0.25": 0.030517923259387115
+      },
+      {
+        "des": "2021 BJ3",
+        "name": "(2021 BJ3)",
+        "time_utc": "2027-02-04T07:04:00Z",
+        "time_ct": "2027-02-04 01:04 CT",
+        "dist_au": 0.0166135730683161,
+        "dist_ld": 6.465544109622669,
+        "dist_min_au": 0.0147897878927972,
+        "v_rel_km_s": 11.0232958200835,
+        "v_inf_km_s": 11.0087370483836,
+        "h": 25.1,
+        "diameter_km": 0.03392039985565805,
+        "diameter_sigma_km": null,
+        "diameter_source": "h_albedo_0.14",
+        "diameter_km_albedo_0.05": 0.05675968528656264,
+        "diameter_km_albedo_0.25": 0.025383702936449738
       }
     ]
   },
@@ -992,8 +1009,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/fireball.api",
     "cneos": "https://cneos.jpl.nasa.gov/fireballs/",
     "signature": {
-      "source": "NASA/JPL Fireball Data API",
-      "version": "1.2"
+      "version": "1.2",
+      "source": "NASA/JPL Fireball Data API"
     },
     "count": 15,
     "reported_count": "15",
