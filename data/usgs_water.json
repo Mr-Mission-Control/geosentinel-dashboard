@@ -4,7 +4,7 @@
  "qpu": false,
  "label": "experimental correlation input, not predictive",
  "used_in_index": false,
- "collected_at": "2026-12-09T17:55:03Z",
+ "collected_at": "2026-12-10T07:37:21Z",
  "attribution": {
   "attribution": "USGS Water Data",
   "source": "U.S. Geological Survey",
@@ -40,9 +40,9 @@
     "lon": -92.9338888888889,
     "lat": 34.7975,
     "discharge_cfs": 0.05,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
+    "discharge_time": "2026-12-10T07:00:00+00:00",
     "gage_height_ft": 2.77,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07361500",
@@ -59,10 +59,10 @@
     "name": "AR River at James W. Trimble L&D nr Van Buren, AR",
     "lon": -94.29833333333333,
     "lat": 35.348888888888894,
-    "discharge_cfs": 11000.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 391.6,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 16200.0,
+    "discharge_time": "2010-10-01T04:00:00+00:00",
+    "gage_height_ft": 391.5,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07250500",
@@ -71,8 +71,8 @@
     "lat": 35.43085,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 19.23,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_ft": 19.06,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07258000",
@@ -81,18 +81,18 @@
     "lat": 35.2261111111111,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 7.15,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_ft": 6.23,
+    "gage_height_time": "2026-12-10T06:00:00+00:00"
    },
    {
     "id": "USGS-07249455",
     "name": "Arkansas River at Ft. Smith, Ar.",
     "lon": -94.4324373176132,
     "lat": 35.3917577110896,
-    "discharge_cfs": 11000.0,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 11.36,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 12200.0,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 11.28,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07263500",
@@ -101,18 +101,18 @@
     "lat": 34.74933055555556,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 7.36,
-    "gage_height_time": "2026-12-09T16:00:00+00:00"
+    "gage_height_ft": 7.57,
+    "gage_height_time": "2026-12-10T06:00:00+00:00"
    },
    {
     "id": "USGS-07263450",
     "name": "Arkansas River at Murray Dam near Little Rock, AR",
     "lon": -92.3583333333333,
     "lat": 34.7930555555556,
-    "discharge_cfs": 14400.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 231.21,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 27300.0,
+    "discharge_time": "2010-04-28T04:00:00+00:00",
+    "gage_height_ft": 231.46,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07265280",
@@ -121,8 +121,8 @@
     "lat": 33.978611111111114,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 26.33,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "gage_height_ft": 26.55,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07263650",
@@ -131,8 +131,8 @@
     "lat": 34.290277777777774,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 31.38,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_ft": 31.46,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07260800",
@@ -141,48 +141,48 @@
     "lat": 35.12694444444445,
     "discharge_cfs": 50100.0,
     "discharge_time": "2026-07-20T22:45:00+00:00",
-    "gage_height_ft": 9.8,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "gage_height_ft": 10.72,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07196900",
     "name": "Baron Fork at Dutch Mills, AR",
     "lon": -94.4863888888889,
     "lat": 35.88,
-    "discharge_cfs": 5.05,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 1.66,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 4.01,
+    "discharge_time": "2026-12-10T07:30:00+00:00",
+    "gage_height_ft": 1.62,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07364133",
     "name": "Bayou Bartholomew at Garrett Bridge, AR",
     "lon": -91.65611111111112,
     "lat": 33.86638888888889,
-    "discharge_cfs": 415.0,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 8.76,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 401.0,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 8.66,
+    "gage_height_time": "2026-12-10T06:15:00+00:00"
    },
    {
     "id": "USGS-07364150",
     "name": "Bayou Bartholomew near McGehee, AR",
     "lon": -91.4458333333333,
     "lat": 33.6277777777778,
-    "discharge_cfs": 61.4,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 3.13,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 55.3,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 3.01,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07364185",
     "name": "Bayou Bartholomew near Portland, AR",
     "lon": -91.5355555555555,
     "lat": 33.2355555555556,
-    "discharge_cfs": 26.8,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 11.96,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 29.8,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 12.01,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07364122",
@@ -201,8 +201,8 @@
     "lat": 34.9361111111111,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 11.53,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_ft": 11.54,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07077700",
@@ -219,10 +219,10 @@
     "name": "Bayou Macon at Eudora, AR",
     "lon": -91.2544444444444,
     "lat": 33.1002777777778,
-    "discharge_cfs": 304.0,
-    "discharge_time": "2026-12-09T17:45:00+00:00",
-    "gage_height_ft": 6.26,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "discharge_cfs": 134.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 4.76,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07264000",
@@ -230,9 +230,9 @@
     "lon": -91.91583333333334,
     "lat": 34.736666666666665,
     "discharge_cfs": null,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
+    "discharge_time": "2026-12-10T06:45:00+00:00",
     "gage_height_ft": null,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07264500",
@@ -261,8 +261,8 @@
     "lat": 34.3478194444444,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 177.69,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_ft": 177.77,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07054410",
@@ -271,18 +271,18 @@
     "lat": 36.4494444444444,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 0.21,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 0.18,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07056515",
     "name": "Bear Creek near Silver Hill, AR",
     "lon": -92.71333333333334,
     "lat": 35.94,
-    "discharge_cfs": 27.4,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 2.54,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 25.9,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 2.52,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07263885",
@@ -291,8 +291,8 @@
     "lat": 34.25159444444444,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 176.56,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 176.43,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07058980",
@@ -301,8 +301,8 @@
     "lat": 36.422777777777775,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 3.64,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "gage_height_ft": 3.62,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07055814",
@@ -331,8 +331,8 @@
     "lat": 36.3575,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 6.38,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "gage_height_ft": 6.35,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07076530",
@@ -359,10 +359,10 @@
     "name": "Big Piney Creek at Highway 164 near Dover, AR",
     "lon": -93.1813888888889,
     "lat": 35.5058333333333,
-    "discharge_cfs": 274.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 1.45,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 238.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 1.34,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07257000",
@@ -379,10 +379,10 @@
     "name": "Black River at Black Rock, AR",
     "lon": -91.09777777777778,
     "lat": 36.1025,
-    "discharge_cfs": 4920.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 4.08,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 4600.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 3.71,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07074420",
@@ -399,10 +399,10 @@
     "name": "Black River at Pocahontas, AR",
     "lon": -90.97027777777778,
     "lat": 36.25416666666667,
-    "discharge_cfs": 3850.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 4.17,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 3690.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 3.93,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07064000",
@@ -410,29 +410,29 @@
     "lon": -90.54138888888889,
     "lat": 36.401944444444446,
     "discharge_cfs": null,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 7.94,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 7.7,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07064026",
     "name": "Black River near Peach Orchard, AR",
     "lon": -90.71552777777778,
     "lat": 36.31597222222222,
-    "discharge_cfs": 1240.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 268.38,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 1260.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 268.44,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07355860",
     "name": "Board Camp Cr nr Wolf Pen Gap Rec nr Nunley, AR",
     "lon": -94.1178611111111,
     "lat": 34.4859722222222,
-    "discharge_cfs": 1.07,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 6.58,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 0.75,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 6.55,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07355880",
@@ -449,10 +449,10 @@
     "name": "Boeuf River nr Eudora, AR",
     "lon": -91.3477777777778,
     "lat": 33.1241666666667,
-    "discharge_cfs": 569.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 3.38,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 271.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 3.01,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-072632962",
@@ -460,9 +460,9 @@
     "lon": -92.68111111111112,
     "lat": 34.88111111111111,
     "discharge_cfs": 0.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
+    "discharge_time": "2026-12-10T06:45:00+00:00",
     "gage_height_ft": 1.58,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07260671",
@@ -510,9 +510,9 @@
     "lon": -90.93239722222222,
     "lat": 35.32345,
     "discharge_cfs": null,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
+    "discharge_time": "2026-12-10T06:45:00+00:00",
     "gage_height_ft": null,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07263886",
@@ -539,60 +539,60 @@
     "name": "Buffalo River at Ponca, AR",
     "lon": -93.3547222222222,
     "lat": 36.0225,
-    "discharge_cfs": 66.5,
-    "discharge_time": "2026-12-09T17:45:00+00:00",
-    "gage_height_ft": 3.7,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "discharge_cfs": 61.8,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 3.66,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07055680",
     "name": "Buffalo River at Pruitt, AR",
     "lon": -93.13777777777779,
     "lat": 36.05916666666666,
-    "discharge_cfs": 59.6,
-    "discharge_time": "2026-12-09T17:45:00+00:00",
-    "gage_height_ft": 3.39,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "discharge_cfs": 53.7,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 3.32,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07055646",
     "name": "Buffalo River near Boxley, AR",
     "lon": -93.405,
     "lat": 35.9388888888889,
-    "discharge_cfs": 28.1,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 2.22,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 26.2,
+    "discharge_time": "2026-12-10T07:30:00+00:00",
+    "gage_height_ft": 2.19,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07056700",
     "name": "Buffalo River near Harriet, AR",
     "lon": -92.5775,
     "lat": 36.06777777777778,
-    "discharge_cfs": 763.0,
-    "discharge_time": "2026-12-09T17:45:00+00:00",
-    "gage_height_ft": 4.47,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "discharge_cfs": 642.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 4.3,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07056000",
     "name": "Buffalo River near St. Joe, AR",
     "lon": -92.74722222222222,
     "lat": 35.98305555555556,
-    "discharge_cfs": 508.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 4.32,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 425.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 4.12,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07077380",
     "name": "Cache River at Egypt, AR",
     "lon": -90.9330555555556,
     "lat": 35.8575,
-    "discharge_cfs": 4290.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 19.58,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 4040.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 19.13,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07077500",
@@ -600,19 +600,19 @@
     "lon": -91.2363888888889,
     "lat": 35.2697222222222,
     "discharge_cfs": null,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
+    "discharge_time": "2026-12-10T07:15:00+00:00",
     "gage_height_ft": null,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07077555",
     "name": "Cache River near Cotton Plant, AR",
     "lon": -91.32249999999999,
     "lat": 35.035555555555554,
-    "discharge_cfs": 76.1,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 4.66,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 149.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 5.34,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07359700",
@@ -629,20 +629,20 @@
     "name": "Caddo River near Caddo Gap, AR",
     "lon": -93.6061111111111,
     "lat": 34.3827777777778,
-    "discharge_cfs": 55.0,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 5.03,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 41.1,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 5.01,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07261000",
     "name": "Cadron Creek near Guy, AR",
     "lon": -92.4038888888889,
     "lat": 35.2986111111111,
-    "discharge_cfs": 26.4,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 1.19,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 22.2,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 1.13,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07261250",
@@ -671,8 +671,8 @@
     "lat": 34.20952777777778,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 164.11,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 170.35,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07263887",
@@ -720,9 +720,9 @@
     "lon": -94.501669,
     "lat": 36.34195,
     "discharge_cfs": 10.1,
-    "discharge_time": "2026-12-09T17:45:00+00:00",
+    "discharge_time": "2026-12-10T06:45:00+00:00",
     "gage_height_ft": 6.93,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07369654",
@@ -751,28 +751,28 @@
     "lat": 34.045,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 2.63,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_ft": 2.61,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07340300",
     "name": "Cossatot River near Vandervoort, AR",
     "lon": -94.2363888888889,
     "lat": 34.38,
-    "discharge_cfs": 27.2,
-    "discharge_time": "2026-12-09T17:45:00+00:00",
-    "gage_height_ft": 2.17,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "discharge_cfs": 23.2,
+    "discharge_time": "2026-12-10T07:30:00+00:00",
+    "gage_height_ft": 2.12,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07055607",
     "name": "Crooked Creek at Kelly Crossing at Yellville, AR",
     "lon": -92.70944444444444,
     "lat": 36.23027777777778,
-    "discharge_cfs": 102.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 9.97,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 92.4,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 9.87,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07265000",
@@ -801,8 +801,8 @@
     "lat": 36.37006513342794,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 3.25,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_ft": 3.05,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07074886",
@@ -811,18 +811,18 @@
     "lat": 35.2884972222222,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 189.45,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "gage_height_ft": 189.44,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07261090",
     "name": "Cypress Creek nr Birdtown, AR",
     "lon": -92.6302777777778,
     "lat": 35.2708333333333,
-    "discharge_cfs": 0.04,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 3.06,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 0.02,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 3.04,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07364130",
@@ -860,9 +860,9 @@
     "lon": -93.720592,
     "lat": 34.956661,
     "discharge_cfs": 0.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 5.03,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 5.02,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07261200",
@@ -899,30 +899,30 @@
     "name": "Eleven Point River near Ravenden Springs, AR",
     "lon": -91.11416666666666,
     "lat": 36.34638888888889,
-    "discharge_cfs": 429.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 2.57,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 417.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 2.55,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-072638805",
     "name": "Fish Lake Ditch near Altheimer, AR",
     "lon": -91.69908333333333,
     "lat": 34.26116388888889,
-    "discharge_cfs": 26.7,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 176.4,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 34.6,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 176.58,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07195800",
     "name": "Flint Creek at Springtown, AR",
     "lon": -94.4336111111111,
     "lat": 36.2561111111111,
-    "discharge_cfs": 5.15,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 3.67,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 4.9,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 3.66,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07263605",
@@ -930,49 +930,49 @@
     "lon": -92.2134876437565,
     "lat": 34.71871627186374,
     "discharge_cfs": null,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 8.63,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 8.85,
+    "gage_height_time": "2026-12-10T06:15:00+00:00"
    },
    {
     "id": "USGS-07263555",
     "name": "Fourche Creek at Univ. Avenue at Little Rock, AR",
     "lon": -92.34444444444443,
     "lat": 34.706944444444446,
-    "discharge_cfs": 18.4,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 2.87,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 15.7,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 2.78,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07263115",
     "name": "Fourche La Fave River near Houston, AR",
     "lon": -92.7234984401607,
     "lat": 35.0120319208137,
-    "discharge_cfs": -23.5,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 9.27,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": -32.8,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 9.88,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07263012",
     "name": "Fourche LaFave River near Aplin, AR",
     "lon": -92.985,
     "lat": 34.9566666666667,
-    "discharge_cfs": 71.7,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 5.46,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 55.5,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 5.39,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07261500",
     "name": "Fourche LaFave River Near Gravelly, AR",
     "lon": -93.65722222222223,
     "lat": 34.8725,
-    "discharge_cfs": 6.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 1.28,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 5.6,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 1.27,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07068890",
@@ -981,8 +981,8 @@
     "lat": 36.33924054944265,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 4.34,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "gage_height_ft": 4.12,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07251500",
@@ -992,17 +992,17 @@
     "discharge_cfs": null,
     "discharge_time": null,
     "gage_height_ft": -1.8,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07250965",
     "name": "Frog Bayou at Winfrey, AR",
     "lon": -94.1136111111111,
     "lat": 35.7222222222222,
-    "discharge_cfs": 11.5,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 2.76,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 9.53,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 2.73,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07355870",
@@ -1011,8 +1011,8 @@
     "lat": 34.4841111111111,
     "discharge_cfs": 1.14,
     "discharge_time": "2023-11-28T18:15:00+00:00",
-    "gage_height_ft": 8.91,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_ft": 8.9,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07074888",
@@ -1021,8 +1021,8 @@
     "lat": 35.2006277777778,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 179.45,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "gage_height_ft": 179.51,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07263880",
@@ -1031,8 +1031,8 @@
     "lat": 34.28247222222222,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 176.28,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 176.34,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07263570",
@@ -1051,8 +1051,8 @@
     "lat": 34.494,
     "discharge_cfs": null,
     "discharge_time": "2025-12-03T05:55:00+00:00",
-    "gage_height_ft": 2.97,
-    "gage_height_time": "2026-12-09T16:50:00+00:00"
+    "gage_height_ft": 2.95,
+    "gage_height_time": "2026-12-10T06:50:00+00:00"
    },
    {
     "id": "USGS-07358550",
@@ -1080,9 +1080,9 @@
     "lon": -93.0505555555555,
     "lat": 34.5027777777778,
     "discharge_cfs": 5.05,
-    "discharge_time": "2026-12-09T16:50:00+00:00",
+    "discharge_time": "2026-12-10T06:50:00+00:00",
     "gage_height_ft": 0.14,
-    "gage_height_time": "2026-12-09T16:50:00+00:00"
+    "gage_height_time": "2026-12-10T06:50:00+00:00"
    },
    {
     "id": "USGS-07358257",
@@ -1092,7 +1092,7 @@
     "discharge_cfs": 0.26,
     "discharge_time": "2024-10-01T05:55:00+00:00",
     "gage_height_ft": 0.2,
-    "gage_height_time": "2026-12-09T17:40:00+00:00"
+    "gage_height_time": "2026-12-10T06:40:00+00:00"
    },
    {
     "id": "USGS-07257693",
@@ -1119,10 +1119,10 @@
     "name": "Hurricane Creek below Sheridan, AR",
     "lon": -92.37249999999999,
     "lat": 34.228611111111114,
-    "discharge_cfs": 53.4,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 3.84,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 33.4,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 3.34,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07265010",
@@ -1139,30 +1139,30 @@
     "name": "Illinois Bayou near Scottsville, AR",
     "lon": -93.0411111111111,
     "lat": 35.4663888888889,
-    "discharge_cfs": 340.0,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 6.21,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 300.0,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 6.12,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07195400",
     "name": "Illinois River at Hwy. 16 near Siloam Springs AR",
     "lon": -94.4947222222222,
     "lat": 36.1447222222222,
-    "discharge_cfs": 263.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 6.4,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 251.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 6.36,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07194800",
     "name": "Illinois River at Savoy, AR",
     "lon": -94.3444444444444,
     "lat": 36.1030555555556,
-    "discharge_cfs": 41.4,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 2.23,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 38.5,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 2.2,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07195430",
@@ -1171,48 +1171,48 @@
     "lat": 36.10861111111111,
     "discharge_cfs": 584.0,
     "discharge_time": "2025-10-01T05:45:00+00:00",
-    "gage_height_ft": 3.01,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "gage_height_ft": 2.92,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07250974",
     "name": "Jack Creek near Winfrey, AR",
     "lon": -94.0916666666667,
     "lat": 35.7044444444444,
-    "discharge_cfs": 1.0,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": -0.05,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 0.89,
+    "discharge_time": "2026-12-10T06:15:00+00:00",
+    "gage_height_ft": -0.06,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07249400",
     "name": "James Fork near Hackett, AR",
     "lon": -94.4069444444444,
     "lat": 35.1625,
-    "discharge_cfs": 0.25,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 2.56,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 0.36,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 2.59,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07250935",
     "name": "Jones Creek at Winfrey, AR",
     "lon": -94.1030555555556,
     "lat": 35.7358333333333,
-    "discharge_cfs": 2.36,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 4.86,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 1.75,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 4.82,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07050500",
     "name": "Kings River near Berryville, AR",
     "lon": -93.62083333333332,
     "lat": 36.42722222222222,
-    "discharge_cfs": 193.0,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 3.77,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 173.0,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 3.69,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07047932",
@@ -1220,9 +1220,9 @@
     "lon": -90.79039007864996,
     "lat": 35.47370200176932,
     "discharge_cfs": null,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
+    "discharge_time": "2026-12-10T06:30:00+00:00",
     "gage_height_ft": null,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-072632966",
@@ -1231,28 +1231,28 @@
     "lat": 34.875277777777775,
     "discharge_cfs": 11000.0,
     "discharge_time": "2018-11-01T06:45:00+00:00",
-    "gage_height_ft": 2.75,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "gage_height_ft": 2.67,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07047950",
     "name": "LAnguille River at Palestine, AR",
     "lon": -90.8855555555556,
     "lat": 34.9727777777778,
-    "discharge_cfs": 507.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 18.64,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 517.0,
+    "discharge_time": "2026-12-10T06:00:00+00:00",
+    "gage_height_ft": 18.71,
+    "gage_height_time": "2026-12-10T06:00:00+00:00"
    },
    {
     "id": "USGS-07047942",
     "name": "LAnguille River near Colt, AR",
     "lon": -90.8780555555555,
     "lat": 35.1447222222222,
-    "discharge_cfs": 219.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 7.32,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 230.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 7.46,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07250000",
@@ -1279,10 +1279,10 @@
     "name": "Little Missouri River near Langley, AR",
     "lon": -93.8997222222222,
     "lat": 34.3116666666667,
-    "discharge_cfs": 25.1,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 3.43,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 19.4,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 3.38,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07257200",
@@ -1291,8 +1291,8 @@
     "lat": 35.45,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 2.81,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 2.76,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07076634",
@@ -1301,18 +1301,18 @@
     "lat": 35.2675,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 3.73,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_ft": 3.67,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07076517",
     "name": "Little Red River near Dewey, AR",
     "lon": -91.74583333333334,
     "lat": 35.43805555555555,
-    "discharge_cfs": 409.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 4.26,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 196.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 3.54,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07076000",
@@ -1339,20 +1339,20 @@
     "name": "Little River near Horatio, AR",
     "lon": -94.3866666666667,
     "lat": 33.9194444444444,
-    "discharge_cfs": 737.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 5.3,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 588.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 5.31,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07064040",
     "name": "Little River near Peach Orchard, AR",
     "lon": -90.69908333333333,
     "lat": 36.29716666666666,
-    "discharge_cfs": 682.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 267.44,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 745.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 267.71,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07053207",
@@ -1361,8 +1361,8 @@
     "lat": 36.38944444444444,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 2.61,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "gage_height_ft": 2.58,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07077652",
@@ -1391,8 +1391,8 @@
     "lat": 34.26121111111111,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 175.19,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_ft": 170.37,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07263883",
@@ -1401,8 +1401,8 @@
     "lat": 34.24897222222222,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 170.17,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 176.35,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07263884",
@@ -1411,8 +1411,8 @@
     "lat": 34.24627777777778,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 176.21,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "gage_height_ft": 175.4,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07263300",
@@ -1430,9 +1430,9 @@
     "lon": -92.77444444444444,
     "lat": 34.876111111111115,
     "discharge_cfs": 0.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
+    "discharge_time": "2026-12-10T07:00:00+00:00",
     "gage_height_ft": 0.63,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-072632963",
@@ -1440,7 +1440,7 @@
     "lon": -92.6745833333333,
     "lat": 34.8748888888889,
     "discharge_cfs": 0.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
+    "discharge_time": "2026-12-10T06:45:00+00:00",
     "gage_height_ft": null,
     "gage_height_time": null
    },
@@ -1450,9 +1450,9 @@
     "lon": -92.68555555555555,
     "lat": 34.87888888888889,
     "discharge_cfs": 0.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 4.91,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 4.9,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-072632958",
@@ -1461,8 +1461,8 @@
     "lat": 34.8850277777778,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 17.56,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "gage_height_ft": 17.55,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07257460",
@@ -1479,10 +1479,10 @@
     "name": "Middle Fork of Little Red River at Shirley, AR",
     "lon": -92.2927777777778,
     "lat": 35.6566666666667,
-    "discharge_cfs": 196.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 6.67,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 155.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 6.53,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07362641",
@@ -1551,28 +1551,28 @@
     "lat": 34.646055555555556,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 231.06,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 231.05,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-071948095",
     "name": "Mud Creek near Johnson, AR",
     "lon": -94.1625611111111,
     "lat": 36.1228083333333,
-    "discharge_cfs": 12.9,
-    "discharge_time": "2026-12-09T17:25:00+00:00",
-    "gage_height_ft": 3.57,
-    "gage_height_time": "2026-12-09T17:25:00+00:00"
+    "discharge_cfs": 11.1,
+    "discharge_time": "2026-12-10T07:25:00+00:00",
+    "gage_height_ft": 3.53,
+    "gage_height_time": "2026-12-10T07:25:00+00:00"
    },
    {
     "id": "USGS-07252000",
     "name": "Mulberry River near Mulberry, AR",
     "lon": -94.0152777777778,
     "lat": 35.5769444444445,
-    "discharge_cfs": 67.3,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 1.33,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 63.0,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 1.31,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07064060",
@@ -1629,30 +1629,30 @@
     "name": "North Sylamore Creek near Fifty Six, AR",
     "lon": -92.2138888888889,
     "lat": 35.9916666666667,
-    "discharge_cfs": 10.8,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 1.64,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 9.1,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 1.6,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07194880",
     "name": "Osage Creek near Cave Springs, AR",
     "lon": -94.22799705217525,
     "lat": 36.28145921831012,
-    "discharge_cfs": 34.7,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 1.44,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 32.5,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 1.4,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07195000",
     "name": "Osage Creek near Elm Springs, AR",
     "lon": -94.28833333333333,
     "lat": 36.221944444444446,
-    "discharge_cfs": 123.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 2.87,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 125.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 2.88,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07358501",
@@ -1670,19 +1670,19 @@
     "lon": -92.8180555555555,
     "lat": 33.5963888888889,
     "discharge_cfs": 1160.0,
-    "discharge_time": "2026-12-09T17:45:00+00:00",
+    "discharge_time": "2026-12-10T06:45:00+00:00",
     "gage_height_ft": 6.26,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07364078",
     "name": "Ouachita River at Felsenthal L&D (lower)",
     "lon": -92.1208333333333,
     "lat": 33.0561111111111,
-    "discharge_cfs": 491.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 49.47,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 624.0,
+    "discharge_time": "2026-12-10T06:00:00+00:00",
+    "gage_height_ft": 49.56,
+    "gage_height_time": "2026-12-10T06:00:00+00:00"
    },
    {
     "id": "USGS-07359002",
@@ -1690,9 +1690,9 @@
     "lon": -92.890833,
     "lat": 34.426111,
     "discharge_cfs": 292.0,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
+    "discharge_time": "2026-12-10T07:15:00+00:00",
     "gage_height_ft": 2.75,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07359001",
@@ -1729,30 +1729,30 @@
     "name": "Ouachita River near Mount Ida, AR",
     "lon": -93.6975,
     "lat": 34.61,
-    "discharge_cfs": 182.0,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 2.87,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 105.0,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 2.8,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07260500",
     "name": "Petit Jean River at Danville, AR",
     "lon": -93.39555555555556,
     "lat": 35.058611111111105,
-    "discharge_cfs": 0.73,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 10.2,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 0.6,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 10.18,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07258500",
     "name": "Petit Jean River near Booneville, AR",
     "lon": -93.9236111111111,
     "lat": 35.1069444444444,
-    "discharge_cfs": 12.5,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 1.68,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 12.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 1.67,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07260640",
@@ -1761,8 +1761,8 @@
     "lat": 35.0741666666667,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 1.14,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 1.08,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07259500",
@@ -1779,10 +1779,10 @@
     "name": "Poteau River at Cauthron, AR",
     "lon": -94.2994444444444,
     "lat": 34.9188888888889,
-    "discharge_cfs": 0.44,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 4.27,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 0.13,
+    "discharge_time": "2026-12-10T07:30:00+00:00",
+    "gage_height_ft": 4.21,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07049563",
@@ -1799,30 +1799,30 @@
     "name": "Red River at Fulton, AR",
     "lon": -93.813794170572,
     "lat": 33.6073428501977,
-    "discharge_cfs": 1300.0,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": -2.76,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 1230.0,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": -2.85,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07337000",
     "name": "Red River at Index, AR",
     "lon": -94.0411111111111,
     "lat": 33.5519444444444,
-    "discharge_cfs": 1040.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 0.11,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 968.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 0.06,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07344370",
     "name": "Red River at Spring Bank, AR",
     "lon": -93.8594444444444,
     "lat": 33.0894444444444,
-    "discharge_cfs": 1930.0,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 10.59,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 1920.0,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 10.58,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-072632982",
@@ -1859,30 +1859,30 @@
     "name": "Richland Creek near Goshen, AR",
     "lon": -93.9742222222222,
     "lat": 36.0485555555556,
-    "discharge_cfs": 19.2,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 7.35,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 14.6,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 7.27,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07055875",
     "name": "Richland Creek near Witts Spring, AR",
     "lon": -92.92888888888889,
     "lat": 35.79722222222222,
-    "discharge_cfs": 100.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 1.72,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 88.1,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 1.64,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07263580",
     "name": "Rock Creek at 36th Street at Little Rock, AR",
     "lon": -92.35888888888888,
     "lat": 34.72416666666667,
-    "discharge_cfs": 4.25,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 2.23,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 3.29,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 2.19,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07339500",
@@ -1891,8 +1891,8 @@
     "lat": 34.0475,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 1.9,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_ft": 1.89,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07075280",
@@ -1919,10 +1919,10 @@
     "name": "Saline River at Benton, AR",
     "lon": -92.6102777777778,
     "lat": 34.5677777777778,
-    "discharge_cfs": 64.4,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 3.47,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 55.3,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 3.44,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07341000",
@@ -1931,48 +1931,48 @@
     "lat": 34.0961111111111,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 3.54,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "gage_height_ft": 3.55,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07341200",
     "name": "Saline River near Lockesburg, AR",
     "lon": -94.0616666666667,
     "lat": 33.9622222222222,
-    "discharge_cfs": 11.2,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 2.81,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 9.48,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 2.78,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07363500",
     "name": "Saline River near Rye, AR",
     "lon": -92.0258333333333,
     "lat": 33.7008333333333,
-    "discharge_cfs": 227.0,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 5.76,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 247.0,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 5.86,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07363054",
     "name": "Saline River near Shaw, AR",
     "lon": -92.57175914164617,
     "lat": 34.49881505930414,
-    "discharge_cfs": 103.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 8.57,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 84.3,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 8.44,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07363200",
     "name": "Saline River near Sheridan, AR",
     "lon": -92.4055555555556,
     "lat": 34.1161111111111,
-    "discharge_cfs": 114.0,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 3.61,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 91.6,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 3.39,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07364000",
@@ -1989,10 +1989,10 @@
     "name": "Salt Bayou Ditch nr Humphrey, AR",
     "lon": -91.72027777777778,
     "lat": 34.39472222222222,
-    "discharge_cfs": 185.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 176.41,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 189.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 176.46,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07046400",
@@ -2001,18 +2001,18 @@
     "lat": 35.929786111111106,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 237.14,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "gage_height_ft": 237.37,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07362100",
     "name": "Smackover Creek near Smackover, AR",
     "lon": -92.77666666666667,
     "lat": 33.375277777777775,
-    "discharge_cfs": 63.5,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 3.76,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 47.1,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 3.41,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07362579",
@@ -2029,30 +2029,30 @@
     "name": "South Fork of Little Red River at Clinton, AR",
     "lon": -92.45138888888889,
     "lat": 35.58694444444445,
-    "discharge_cfs": 277.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 5.0,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 246.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 4.91,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07075270",
     "name": "South Fork of Little Red River near Scotland, AR",
     "lon": -92.62194444444444,
     "lat": 35.569722222222225,
-    "discharge_cfs": 134.0,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 2.47,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 119.0,
+    "discharge_time": "2026-12-10T06:15:00+00:00",
+    "gage_height_ft": 2.39,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07069295",
     "name": "South Fork Spring River at Saddle, AR",
     "lon": -91.63361111111112,
     "lat": 36.352222222222224,
-    "discharge_cfs": 28.5,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 2.22,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 26.4,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 2.2,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07263000",
@@ -2061,8 +2061,8 @@
     "lat": 34.9119444444444,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 2.56,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "gage_height_ft": 2.5,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-071948140",
@@ -2081,28 +2081,28 @@
     "lat": 35.4683333333333,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 2.89,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 2.87,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07191179",
     "name": "Spavinaw Creek near Cherokee City, AR",
     "lon": -94.5877200848544,
     "lat": 36.3420235344013,
-    "discharge_cfs": 42.1,
-    "discharge_time": "2026-12-09T17:45:00+00:00",
-    "gage_height_ft": 5.56,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "discharge_cfs": 39.1,
+    "discharge_time": "2026-12-10T07:30:00+00:00",
+    "gage_height_ft": 5.53,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07191160",
     "name": "Spavinaw Creek near Maysville, AR",
     "lon": -94.5513298668107,
     "lat": 36.3645225860714,
-    "discharge_cfs": 30.9,
-    "discharge_time": "2026-12-09T17:45:00+00:00",
-    "gage_height_ft": 6.84,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "discharge_cfs": 28.5,
+    "discharge_time": "2026-12-10T07:30:00+00:00",
+    "gage_height_ft": 6.81,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07194933",
@@ -2129,10 +2129,10 @@
     "name": "Spring River at Imboden, AR",
     "lon": -91.1716666666667,
     "lat": 36.2055555555556,
-    "discharge_cfs": 453.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 3.09,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 433.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 3.04,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07069305",
@@ -2140,9 +2140,9 @@
     "lon": -91.48277777777778,
     "lat": 36.31361111111111,
     "discharge_cfs": 353.0,
-    "discharge_time": "2026-12-09T17:45:00+00:00",
+    "discharge_time": "2026-12-10T07:15:00+00:00",
     "gage_height_ft": 2.89,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07069220",
@@ -2152,7 +2152,7 @@
     "discharge_cfs": 295.0,
     "discharge_time": "2016-10-05T22:15:00+00:00",
     "gage_height_ft": 5.67,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07040450",
@@ -2221,8 +2221,8 @@
     "lat": 36.111111111111114,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 1.47,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_ft": 1.44,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07060892",
@@ -2259,10 +2259,10 @@
     "name": "Town Br. at S Morningside at Fayetteville, AR",
     "lon": -94.1494333333333,
     "lat": 36.0449333333333,
-    "discharge_cfs": 2.28,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 13.23,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 2.16,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 13.22,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07048495",
@@ -2321,8 +2321,8 @@
     "lat": 34.27675,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 176.26,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "gage_height_ft": 176.31,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07056545",
@@ -2350,9 +2350,9 @@
     "lon": -91.53569237354537,
     "lat": 36.498125857859684,
     "discharge_cfs": null,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
+    "discharge_time": "2026-12-10T07:15:00+00:00",
     "gage_height_ft": null,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07069297",
@@ -2400,9 +2400,9 @@
     "lon": -94.3927777777778,
     "lat": 35.4844444444444,
     "discharge_cfs": 0.0,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 9.55,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 10.17,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07263265",
@@ -2411,8 +2411,8 @@
     "lat": 34.969655555555555,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 254.26,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "gage_height_ft": 254.33,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-072632968",
@@ -2431,18 +2431,18 @@
     "lat": 34.8519444444444,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 76.78,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "gage_height_ft": 76.75,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07358280",
     "name": null,
     "lon": -93.0535127661593,
     "lat": 34.5117560553897,
-    "discharge_cfs": 0.89,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 1.02,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 0.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 1.63,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07358500",
@@ -2451,8 +2451,8 @@
     "lat": 34.4444638888889,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 396.65,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 396.63,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07359000",
@@ -2461,8 +2461,8 @@
     "lat": 34.429503,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 300.69,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 300.6,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07362590",
@@ -2481,8 +2481,8 @@
     "lat": 34.797777777777775,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 23.7,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 23.64,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07250600",
@@ -2509,20 +2509,20 @@
     "name": "War Eagle Creek near Hindsville, AR",
     "lon": -93.855,
     "lat": 36.2,
-    "discharge_cfs": 122.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 1.23,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 95.9,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 1.06,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07260673",
     "name": "West Fork Point Remove Creek near Hattieville, AR",
     "lon": -92.8730555555556,
     "lat": 35.3247222222222,
-    "discharge_cfs": 403.0,
-    "discharge_time": "2026-12-09T17:45:00+00:00",
-    "gage_height_ft": 5.46,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "discharge_cfs": 353.0,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 5.14,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07260672",
@@ -2539,10 +2539,10 @@
     "name": "West Fork White River east of Fayetteville, AR",
     "lon": -94.08305555555555,
     "lat": 36.053888888888885,
-    "discharge_cfs": 67.2,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 2.27,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 58.1,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 2.19,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-071948150",
@@ -2561,8 +2561,8 @@
     "lat": 35.939166666666665,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 291.94,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "gage_height_ft": 290.66,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07061000",
@@ -2571,68 +2571,68 @@
     "lat": 35.76027777777778,
     "discharge_cfs": 38000.0,
     "discharge_time": "2026-05-30T07:00:00+00:00",
-    "gage_height_ft": 7.43,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "gage_height_ft": 7.4,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07060500",
     "name": "White River at Calico Rock, AR",
     "lon": -92.1430555555556,
     "lat": 36.1166666666667,
-    "discharge_cfs": 7760.0,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 5.23,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 6880.0,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 4.86,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07077000",
     "name": "White River at DeValls Bluff, AR",
     "lon": -91.44472222222223,
     "lat": 34.794444444444444,
-    "discharge_cfs": 9920.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 4.07,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 10200.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 4.26,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07047980",
     "name": "White River at Elkins, AR",
     "lon": -94.00361111111111,
     "lat": 36.00083333333333,
-    "discharge_cfs": 49.5,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 4.35,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 41.8,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 4.28,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07076750",
     "name": "White River at Georgetown, AR",
     "lon": -91.4497222222222,
     "lat": 35.1288888888889,
-    "discharge_cfs": 9160.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 1.87,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 9640.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 2.21,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07074500",
     "name": "White River at Newport, AR",
     "lon": -91.28888888888889,
     "lat": 35.60527777777778,
-    "discharge_cfs": 11600.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 5.25,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 12400.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 5.77,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07074850",
     "name": "White River near Augusta, AR",
     "lon": -91.3941666666667,
     "lat": 35.2944444444444,
-    "discharge_cfs": 9560.0,
-    "discharge_time": "2026-12-09T14:00:00+00:00",
-    "gage_height_ft": 14.86,
-    "gage_height_time": "2026-12-09T14:00:00+00:00"
+    "discharge_cfs": 10700.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 15.75,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07049698",
@@ -2641,18 +2641,18 @@
     "lat": 36.4495555555556,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 1.52,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 0.62,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07048600",
     "name": "White River near Fayetteville, AR",
     "lon": -94.08111111111111,
     "lat": 36.073055555555555,
-    "discharge_cfs": 192.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 2.23,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 170.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 2.15,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07048700",
@@ -2669,20 +2669,20 @@
     "name": "White River near Norfork, AR",
     "lon": -92.3,
     "lat": 36.22361111111111,
-    "discharge_cfs": 4310.0,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 6.0,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 4280.0,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 5.81,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07358253",
     "name": "Whittington Cr at Tunnel Ent at Hot Springs, AR",
     "lon": -93.0575,
     "lat": 34.5171666666667,
-    "discharge_cfs": 2.22,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 0.67,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 1.5,
+    "discharge_time": "2026-12-10T07:30:00+00:00",
+    "gage_height_ft": 0.65,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07358250",
@@ -2699,10 +2699,10 @@
     "name": "Yocum Creek near Oak Grove, AR",
     "lon": -93.3561111111111,
     "lat": 36.4544444444444,
-    "discharge_cfs": 11.2,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 3.52,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 10.6,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 3.51,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-072632971",
@@ -2745,39 +2745,39 @@
     "lon": -94.501669,
     "lat": 36.34195,
     "discharge_cfs": 10.1,
-    "discharge_time": "2026-12-09T17:45:00+00:00",
+    "discharge_time": "2026-12-10T06:45:00+00:00",
     "gage_height_ft": 6.93,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07195800",
     "name": "Flint Creek at Springtown, AR",
     "lon": -94.4336111111111,
     "lat": 36.2561111111111,
-    "discharge_cfs": 5.15,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 3.67,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 4.9,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 3.66,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07195400",
     "name": "Illinois River at Hwy. 16 near Siloam Springs AR",
     "lon": -94.4947222222222,
     "lat": 36.1447222222222,
-    "discharge_cfs": 263.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 6.4,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 251.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 6.36,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07194800",
     "name": "Illinois River at Savoy, AR",
     "lon": -94.3444444444444,
     "lat": 36.1030555555556,
-    "discharge_cfs": 41.4,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 2.23,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 38.5,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 2.2,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07195430",
@@ -2786,28 +2786,28 @@
     "lat": 36.10861111111111,
     "discharge_cfs": 584.0,
     "discharge_time": "2025-10-01T05:45:00+00:00",
-    "gage_height_ft": 3.01,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "gage_height_ft": 2.92,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07050500",
     "name": "Kings River near Berryville, AR",
     "lon": -93.62083333333332,
     "lat": 36.42722222222222,
-    "discharge_cfs": 193.0,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 3.77,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 173.0,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 3.69,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-071948095",
     "name": "Mud Creek near Johnson, AR",
     "lon": -94.1625611111111,
     "lat": 36.1228083333333,
-    "discharge_cfs": 12.9,
-    "discharge_time": "2026-12-09T17:25:00+00:00",
-    "gage_height_ft": 3.57,
-    "gage_height_time": "2026-12-09T17:25:00+00:00"
+    "discharge_cfs": 11.1,
+    "discharge_time": "2026-12-10T07:25:00+00:00",
+    "gage_height_ft": 3.53,
+    "gage_height_time": "2026-12-10T07:25:00+00:00"
    },
    {
     "id": "USGS-07194809",
@@ -2834,20 +2834,20 @@
     "name": "Osage Creek near Cave Springs, AR",
     "lon": -94.22799705217525,
     "lat": 36.28145921831012,
-    "discharge_cfs": 34.7,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 1.44,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 32.5,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 1.4,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07195000",
     "name": "Osage Creek near Elm Springs, AR",
     "lon": -94.28833333333333,
     "lat": 36.221944444444446,
-    "discharge_cfs": 123.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 2.87,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 125.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 2.88,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07049563",
@@ -2884,10 +2884,10 @@
     "name": "Richland Creek near Goshen, AR",
     "lon": -93.9742222222222,
     "lat": 36.0485555555556,
-    "discharge_cfs": 19.2,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 7.35,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 14.6,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 7.27,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-071948140",
@@ -2904,20 +2904,20 @@
     "name": "Spavinaw Creek near Cherokee City, AR",
     "lon": -94.5877200848544,
     "lat": 36.3420235344013,
-    "discharge_cfs": 42.1,
-    "discharge_time": "2026-12-09T17:45:00+00:00",
-    "gage_height_ft": 5.56,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "discharge_cfs": 39.1,
+    "discharge_time": "2026-12-10T07:30:00+00:00",
+    "gage_height_ft": 5.53,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07191160",
     "name": "Spavinaw Creek near Maysville, AR",
     "lon": -94.5513298668107,
     "lat": 36.3645225860714,
-    "discharge_cfs": 30.9,
-    "discharge_time": "2026-12-09T17:45:00+00:00",
-    "gage_height_ft": 6.84,
-    "gage_height_time": "2026-12-09T17:45:00+00:00"
+    "discharge_cfs": 28.5,
+    "discharge_time": "2026-12-10T07:30:00+00:00",
+    "gage_height_ft": 6.81,
+    "gage_height_time": "2026-12-10T07:30:00+00:00"
    },
    {
     "id": "USGS-07194933",
@@ -2944,10 +2944,10 @@
     "name": "Town Br. at S Morningside at Fayetteville, AR",
     "lon": -94.1494333333333,
     "lat": 36.0449333333333,
-    "discharge_cfs": 2.28,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 13.23,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 2.16,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 13.22,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07048495",
@@ -2974,30 +2974,30 @@
     "name": null,
     "lon": -93.8336944444444,
     "lat": 36.5809722222222,
-    "discharge_cfs": 54.9,
-    "discharge_time": "2026-12-09T17:40:00+00:00",
-    "gage_height_ft": 0.63,
-    "gage_height_time": "2026-12-09T17:40:00+00:00"
+    "discharge_cfs": 14.0,
+    "discharge_time": "2026-12-10T07:25:00+00:00",
+    "gage_height_ft": 0.62,
+    "gage_height_time": "2026-12-10T07:25:00+00:00"
    },
    {
     "id": "USGS-07188838",
     "name": null,
     "lon": -94.3729722222222,
     "lat": 36.5840555555556,
-    "discharge_cfs": 97.8,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 2.22,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 96.5,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 2.21,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07188885",
     "name": null,
     "lon": -94.4496388888889,
     "lat": 36.5992777777778,
-    "discharge_cfs": 59.8,
-    "discharge_time": "2026-12-09T17:15:00+00:00",
-    "gage_height_ft": 1.16,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "discharge_cfs": 57.1,
+    "discharge_time": "2026-12-10T07:15:00+00:00",
+    "gage_height_ft": 1.14,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07188925",
@@ -3006,8 +3006,8 @@
     "lat": 36.549703,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 5.6,
-    "gage_height_time": "2026-12-09T17:15:00+00:00"
+    "gage_height_ft": 5.57,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-071948215",
@@ -3036,38 +3036,38 @@
     "lat": 36.1305944444444,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 910.99,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 910.91,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07195500",
     "name": null,
     "lon": -94.5721644969735,
     "lat": 36.130081849903,
-    "discharge_cfs": 388.0,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 2.84,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 360.0,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 2.75,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-07049000",
     "name": "War Eagle Creek near Hindsville, AR",
     "lon": -93.855,
     "lat": 36.2,
-    "discharge_cfs": 122.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 1.23,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 95.9,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 1.06,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07048550",
     "name": "West Fork White River east of Fayetteville, AR",
     "lon": -94.08305555555555,
     "lat": 36.053888888888885,
-    "discharge_cfs": 67.2,
-    "discharge_time": "2026-12-09T17:30:00+00:00",
-    "gage_height_ft": 2.27,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "discharge_cfs": 58.1,
+    "discharge_time": "2026-12-10T06:30:00+00:00",
+    "gage_height_ft": 2.19,
+    "gage_height_time": "2026-12-10T06:30:00+00:00"
    },
    {
     "id": "USGS-071948150",
@@ -3084,10 +3084,10 @@
     "name": "White River at Elkins, AR",
     "lon": -94.00361111111111,
     "lat": 36.00083333333333,
-    "discharge_cfs": 49.5,
-    "discharge_time": "2026-12-09T16:45:00+00:00",
-    "gage_height_ft": 4.35,
-    "gage_height_time": "2026-12-09T16:45:00+00:00"
+    "discharge_cfs": 41.8,
+    "discharge_time": "2026-12-10T06:45:00+00:00",
+    "gage_height_ft": 4.28,
+    "gage_height_time": "2026-12-10T06:45:00+00:00"
    },
    {
     "id": "USGS-07049698",
@@ -3096,18 +3096,18 @@
     "lat": 36.4495555555556,
     "discharge_cfs": null,
     "discharge_time": null,
-    "gage_height_ft": 1.52,
-    "gage_height_time": "2026-12-09T17:30:00+00:00"
+    "gage_height_ft": 0.62,
+    "gage_height_time": "2026-12-10T07:15:00+00:00"
    },
    {
     "id": "USGS-07048600",
     "name": "White River near Fayetteville, AR",
     "lon": -94.08111111111111,
     "lat": 36.073055555555555,
-    "discharge_cfs": 192.0,
-    "discharge_time": "2026-12-09T17:00:00+00:00",
-    "gage_height_ft": 2.23,
-    "gage_height_time": "2026-12-09T17:00:00+00:00"
+    "discharge_cfs": 170.0,
+    "discharge_time": "2026-12-10T07:00:00+00:00",
+    "gage_height_ft": 2.15,
+    "gage_height_time": "2026-12-10T07:00:00+00:00"
    },
    {
     "id": "USGS-07048700",
@@ -3122,308 +3122,308 @@
   ]
  },
  "national": {
-  "sites_considered": 13552,
+  "sites_considered": 13553,
   "unusual_rise_count": 25,
   "unusual_rises": [
-   {
-    "id": "USGS-02246621",
-    "name": null,
-    "lon": -81.6964875847948,
-    "lat": 30.4174605803908,
-    "latest_cfs": 5410.0,
-    "latest_time": "2026-12-09T16:45:00+00:00",
-    "prior_daily_mean_cfs": 29.8,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 5380.2,
-    "rise_ratio": 181.544
-   },
    {
     "id": "USGS-14211820",
     "name": null,
     "lon": -122.763154963205,
     "lat": 45.6390051465636,
-    "latest_cfs": 634.0,
-    "latest_time": "2026-12-09T17:20:00+00:00",
+    "latest_cfs": 864.0,
+    "latest_time": "2026-12-10T07:20:00+00:00",
     "prior_daily_mean_cfs": 7.61,
     "prior_daily_date": "2026-12-08",
-    "rise_cfs": 626.39,
-    "rise_ratio": 83.311
+    "rise_cfs": 856.39,
+    "rise_ratio": 113.535
+   },
+   {
+    "id": "USGS-02231291",
+    "name": null,
+    "lon": -81.589817915788,
+    "lat": 30.5507931205194,
+    "latest_cfs": 16300.0,
+    "latest_time": "2026-12-10T06:30:00+00:00",
+    "prior_daily_mean_cfs": 166.0,
+    "prior_daily_date": "2026-12-09",
+    "rise_cfs": 16134.0,
+    "rise_ratio": 98.193
+   },
+   {
+    "id": "USGS-02246621",
+    "name": null,
+    "lon": -81.6964875847948,
+    "lat": 30.4174605803908,
+    "latest_cfs": 5390.0,
+    "latest_time": "2026-12-10T06:45:00+00:00",
+    "prior_daily_mean_cfs": 97.0,
+    "prior_daily_date": "2026-12-09",
+    "rise_cfs": 5293.0,
+    "rise_ratio": 55.567
+   },
+   {
+    "id": "USGS-08277470",
+    "name": null,
+    "lon": -105.602788888889,
+    "lat": 36.1684666666667,
+    "latest_cfs": 578.0,
+    "latest_time": "2026-12-10T07:00:00+00:00",
+    "prior_daily_mean_cfs": 20.1,
+    "prior_daily_date": "2026-12-08",
+    "rise_cfs": 557.9,
+    "rise_ratio": 28.756
    },
    {
     "id": "USGS-02246518",
     "name": null,
     "lon": -81.57,
     "lat": 30.2869694444444,
-    "latest_cfs": 625.0,
-    "latest_time": "2026-12-09T17:30:00+00:00",
-    "prior_daily_mean_cfs": 21.1,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 603.9,
-    "rise_ratio": 29.621
+    "latest_cfs": 580.0,
+    "latest_time": "2026-12-10T06:30:00+00:00",
+    "prior_daily_mean_cfs": 24.4,
+    "prior_daily_date": "2026-12-09",
+    "rise_cfs": 555.6,
+    "rise_ratio": 23.77
    },
    {
-    "id": "USGS-07335300",
+    "id": "USGS-040851385",
     "name": null,
-    "lon": -95.7502479021613,
-    "lat": 34.0267671432906,
-    "latest_cfs": 449.0,
-    "latest_time": "2026-12-09T17:00:00+00:00",
-    "prior_daily_mean_cfs": 18.7,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 430.3,
-    "rise_ratio": 24.011
+    "lon": -88.01,
+    "lat": 44.5286111111111,
+    "latest_cfs": 5290.0,
+    "latest_time": "2026-12-10T07:00:00+00:00",
+    "prior_daily_mean_cfs": 407.0,
+    "prior_daily_date": "2026-12-09",
+    "rise_cfs": 4883.0,
+    "rise_ratio": 12.998
    },
    {
-    "id": "USGS-01365100",
+    "id": "USGS-02246459",
     "name": null,
-    "lon": -74.5130277777778,
-    "lat": 41.8521111111111,
-    "latest_cfs": 350.0,
-    "latest_time": "2026-12-09T17:15:00+00:00",
-    "prior_daily_mean_cfs": 22.2,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 327.8,
-    "rise_ratio": 15.766
+    "lon": -81.7403761100259,
+    "lat": 30.2821837520273,
+    "latest_cfs": 523.0,
+    "latest_time": "2026-12-10T07:00:00+00:00",
+    "prior_daily_mean_cfs": 58.4,
+    "prior_daily_date": "2026-12-09",
+    "rise_cfs": 464.6,
+    "rise_ratio": 8.955
    },
    {
     "id": "USGS-08402000",
     "name": null,
     "lon": -104.333288888889,
     "lat": 32.5112277777778,
-    "latest_cfs": 356.0,
-    "latest_time": "2026-12-09T17:15:00+00:00",
+    "latest_cfs": 360.0,
+    "latest_time": "2026-12-10T07:15:00+00:00",
     "prior_daily_mean_cfs": 44.7,
     "prior_daily_date": "2026-12-08",
-    "rise_cfs": 311.3,
-    "rise_ratio": 7.964
-   },
-   {
-    "id": "USGS-261543080495000",
-    "name": null,
-    "lon": -80.8303611111111,
-    "lat": 26.26025,
-    "latest_cfs": 277.0,
-    "latest_time": "2026-12-09T17:00:00+00:00",
-    "prior_daily_mean_cfs": 35.2,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 241.8,
-    "rise_ratio": 7.869
-   },
-   {
-    "id": "USGS-01480685",
-    "name": null,
-    "lon": -75.71629488536355,
-    "lat": 40.05529150294745,
-    "latest_cfs": 432.0,
-    "latest_time": "2026-12-09T17:00:00+00:00",
-    "prior_daily_mean_cfs": 57.0,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 375.0,
-    "rise_ratio": 7.579
-   },
-   {
-    "id": "USGS-01480700",
-    "name": null,
-    "lon": -75.70851696947916,
-    "lat": 40.03473616942376,
-    "latest_cfs": 488.0,
-    "latest_time": "2026-12-09T17:30:00+00:00",
-    "prior_daily_mean_cfs": 102.0,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 386.0,
-    "rise_ratio": 4.784
-   },
-   {
-    "id": "USGS-07242380",
-    "name": null,
-    "lon": -97.0083614791799,
-    "lat": 35.6808958949023,
-    "latest_cfs": 326.0,
-    "latest_time": "2026-12-09T17:00:00+00:00",
-    "prior_daily_mean_cfs": 71.4,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 254.6,
-    "rise_ratio": 4.566
-   },
-   {
-    "id": "USGS-02257790",
-    "name": null,
-    "lon": -81.0714972222222,
-    "lat": 27.0389222222222,
-    "latest_cfs": 350.0,
-    "latest_time": "2026-12-09T17:15:00+00:00",
-    "prior_daily_mean_cfs": 81.2,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 268.8,
-    "rise_ratio": 4.31
-   },
-   {
-    "id": "USGS-08401500",
-    "name": null,
-    "lon": -104.3711,
-    "lat": 32.5431888888889,
-    "latest_cfs": 349.0,
-    "latest_time": "2026-12-09T17:30:00+00:00",
-    "prior_daily_mean_cfs": 85.0,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 264.0,
-    "rise_ratio": 4.106
-   },
-   {
-    "id": "USGS-0208250410",
-    "name": null,
-    "lon": -77.884148879645,
-    "lat": 35.8998772808878,
-    "latest_cfs": 493.0,
-    "latest_time": "2026-12-09T17:15:00+00:00",
-    "prior_daily_mean_cfs": 121.0,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 372.0,
-    "rise_ratio": 4.074
-   },
-   {
-    "id": "USGS-02310700",
-    "name": null,
-    "lon": -82.61792626701906,
-    "lat": 28.785277047241927,
-    "latest_cfs": 1130.0,
-    "latest_time": "2026-12-09T17:15:00+00:00",
-    "prior_daily_mean_cfs": 286.0,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 844.0,
-    "rise_ratio": 3.951
-   },
-   {
-    "id": "USGS-02310689",
-    "name": null,
-    "lon": -82.60563888888888,
-    "lat": 28.813111111111112,
-    "latest_cfs": 312.0,
-    "latest_time": "2026-12-09T17:15:00+00:00",
-    "prior_daily_mean_cfs": 81.3,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 230.7,
-    "rise_ratio": 3.838
-   },
-   {
-    "id": "USGS-14140000",
-    "name": null,
-    "lon": -122.179655555556,
-    "lat": 45.4373,
-    "latest_cfs": 1250.0,
-    "latest_time": "2026-12-09T16:45:00+00:00",
-    "prior_daily_mean_cfs": 341.0,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 909.0,
-    "rise_ratio": 3.666
-   },
-   {
-    "id": "USGS-14139940",
-    "name": null,
-    "lon": -122.15519444444445,
-    "lat": 45.44852777777778,
-    "latest_cfs": 1250.0,
-    "latest_time": "2026-12-09T16:45:00+00:00",
-    "prior_daily_mean_cfs": 368.0,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 882.0,
-    "rise_ratio": 3.397
+    "rise_cfs": 315.3,
+    "rise_ratio": 8.054
    },
    {
     "id": "USGS-07263450",
     "name": "Arkansas River at Murray Dam near Little Rock, AR",
     "lon": -92.3583333333333,
     "lat": 34.7930555555556,
-    "latest_cfs": 14400.0,
-    "latest_time": "2026-12-09T17:00:00+00:00",
+    "latest_cfs": 27300.0,
+    "latest_time": "2010-04-28T04:00:00+00:00",
     "prior_daily_mean_cfs": 4460.0,
     "prior_daily_date": "2026-12-08",
-    "rise_cfs": 9940.0,
-    "rise_ratio": 3.229
+    "rise_cfs": 22840.0,
+    "rise_ratio": 6.121
    },
    {
-    "id": "USGS-04092750",
+    "id": "USGS-12087000",
     "name": null,
-    "lon": -87.46862222131166,
-    "lat": 41.64918268974166,
-    "latest_cfs": 1500.0,
-    "latest_time": "2026-12-09T17:00:00+00:00",
-    "prior_daily_mean_cfs": 475.0,
+    "lon": -122.3025917301657,
+    "lat": 46.856738848047655,
+    "latest_cfs": 419.0,
+    "latest_time": "2026-12-10T06:45:00+00:00",
+    "prior_daily_mean_cfs": 70.9,
     "prior_daily_date": "2026-12-08",
-    "rise_cfs": 1025.0,
-    "rise_ratio": 3.158
+    "rise_cfs": 348.1,
+    "rise_ratio": 5.91
+   },
+   {
+    "id": "USGS-07335500",
+    "name": null,
+    "lon": -95.5019023109712,
+    "lat": 33.8751049240033,
+    "latest_cfs": 1290.0,
+    "latest_time": "2026-12-10T07:00:00+00:00",
+    "prior_daily_mean_cfs": 235.0,
+    "prior_daily_date": "2026-12-09",
+    "rise_cfs": 1055.0,
+    "rise_ratio": 5.489
+   },
+   {
+    "id": "USGS-12096505",
+    "name": null,
+    "lon": -122.25093117654788,
+    "lat": 47.19673901610395,
+    "latest_cfs": 4720.0,
+    "latest_time": "2026-12-10T06:30:00+00:00",
+    "prior_daily_mean_cfs": 916.0,
+    "prior_daily_date": "2026-12-08",
+    "rise_cfs": 3804.0,
+    "rise_ratio": 5.153
+   },
+   {
+    "id": "USGS-14231000",
+    "name": null,
+    "lon": -121.95694444444445,
+    "lat": 46.53194444444444,
+    "latest_cfs": 5070.0,
+    "latest_time": "2026-12-10T07:30:00+00:00",
+    "prior_daily_mean_cfs": 1100.0,
+    "prior_daily_date": "2026-12-08",
+    "rise_cfs": 3970.0,
+    "rise_ratio": 4.609
+   },
+   {
+    "id": "USGS-12096500",
+    "name": null,
+    "lon": -122.22956251685,
+    "lat": 47.1851011479701,
+    "latest_cfs": 3820.0,
+    "latest_time": "2026-12-10T06:45:00+00:00",
+    "prior_daily_mean_cfs": 895.0,
+    "prior_daily_date": "2026-12-08",
+    "rise_cfs": 2925.0,
+    "rise_ratio": 4.268
+   },
+   {
+    "id": "USGS-12043163",
+    "name": null,
+    "lon": -124.625792264098,
+    "lat": 48.2653434029992,
+    "latest_cfs": 4450.0,
+    "latest_time": "2026-12-10T07:30:00+00:00",
+    "prior_daily_mean_cfs": 1060.0,
+    "prior_daily_date": "2026-12-08",
+    "rise_cfs": 3390.0,
+    "rise_ratio": 4.198
+   },
+   {
+    "id": "USGS-14140000",
+    "name": null,
+    "lon": -122.179655555556,
+    "lat": 45.4373,
+    "latest_cfs": 1420.0,
+    "latest_time": "2026-12-10T06:45:00+00:00",
+    "prior_daily_mean_cfs": 341.0,
+    "prior_daily_date": "2026-12-08",
+    "rise_cfs": 1079.0,
+    "rise_ratio": 4.164
+   },
+   {
+    "id": "USGS-14182500",
+    "name": null,
+    "lon": -122.578973849527,
+    "lat": 44.7915108355795,
+    "latest_cfs": 1550.0,
+    "latest_time": "2026-12-10T07:30:00+00:00",
+    "prior_daily_mean_cfs": 375.0,
+    "prior_daily_date": "2026-12-08",
+    "rise_cfs": 1175.0,
+    "rise_ratio": 4.133
+   },
+   {
+    "id": "USGS-08401500",
+    "name": null,
+    "lon": -104.3711,
+    "lat": 32.5431888888889,
+    "latest_cfs": 351.0,
+    "latest_time": "2026-12-10T07:30:00+00:00",
+    "prior_daily_mean_cfs": 85.0,
+    "prior_daily_date": "2026-12-08",
+    "rise_cfs": 266.0,
+    "rise_ratio": 4.129
+   },
+   {
+    "id": "USGS-14226500",
+    "name": null,
+    "lon": -121.67923443643448,
+    "lat": 46.612856847167805,
+    "latest_cfs": 5240.0,
+    "latest_time": "2026-12-10T07:00:00+00:00",
+    "prior_daily_mean_cfs": 1270.0,
+    "prior_daily_date": "2026-12-08",
+    "rise_cfs": 3970.0,
+    "rise_ratio": 4.126
    },
    {
     "id": "USGS-14142500",
     "name": null,
     "lon": -122.245088516653,
     "lat": 45.4490094356452,
-    "latest_cfs": 2650.0,
-    "latest_time": "2026-12-09T17:45:00+00:00",
+    "latest_cfs": 3420.0,
+    "latest_time": "2026-12-10T06:45:00+00:00",
     "prior_daily_mean_cfs": 850.0,
     "prior_daily_date": "2026-12-08",
-    "rise_cfs": 1800.0,
-    "rise_ratio": 3.118
+    "rise_cfs": 2570.0,
+    "rise_ratio": 4.024
    },
    {
-    "id": "USGS-02047000",
+    "id": "USGS-14236200",
     "name": null,
-    "lon": -77.1660778265545,
-    "lat": 36.7704276281019,
-    "latest_cfs": 1590.0,
-    "latest_time": "2026-12-09T17:15:00+00:00",
-    "prior_daily_mean_cfs": 517.0,
+    "lon": -122.459556375217,
+    "lat": 46.5953843233607,
+    "latest_cfs": 2820.0,
+    "latest_time": "2026-12-10T06:45:00+00:00",
+    "prior_daily_mean_cfs": 739.0,
     "prior_daily_date": "2026-12-08",
-    "rise_cfs": 1073.0,
-    "rise_ratio": 3.075
+    "rise_cfs": 2081.0,
+    "rise_ratio": 3.816
    },
    {
-    "id": "USGS-01480870",
+    "id": "USGS-02091814",
     "name": null,
-    "lon": -75.6732715198976,
-    "lat": 39.9687191196688,
-    "latest_cfs": 433.0,
-    "latest_time": "2026-12-09T17:30:00+00:00",
-    "prior_daily_mean_cfs": 153.0,
-    "prior_daily_date": "2026-12-08",
-    "rise_cfs": 280.0,
-    "rise_ratio": 2.83
+    "lon": -77.3027777777778,
+    "lat": 35.3138888888889,
+    "latest_cfs": 1690.0,
+    "latest_time": "2026-12-10T06:30:00+00:00",
+    "prior_daily_mean_cfs": 455.0,
+    "prior_daily_date": "2026-12-09",
+    "rise_cfs": 1235.0,
+    "rise_ratio": 3.714
    },
    {
-    "id": "USGS-03047000",
+    "id": "USGS-12083000",
     "name": null,
-    "lon": -79.4494444444445,
-    "lat": 40.4588888888889,
-    "latest_cfs": 1350.0,
-    "latest_time": "2026-12-09T16:45:00+00:00",
-    "prior_daily_mean_cfs": 491.0,
+    "lon": -122.1445289684145,
+    "lat": 46.744240678860976,
+    "latest_cfs": 634.0,
+    "latest_time": "2026-12-10T07:00:00+00:00",
+    "prior_daily_mean_cfs": 174.0,
     "prior_daily_date": "2026-12-08",
-    "rise_cfs": 859.0,
-    "rise_ratio": 2.749
+    "rise_cfs": 460.0,
+    "rise_ratio": 3.644
    },
    {
-    "id": "USGS-02102000",
+    "id": "USGS-12095000",
     "name": null,
-    "lon": -79.1161111111111,
-    "lat": 35.6269444444444,
-    "latest_cfs": 922.0,
-    "latest_time": "2026-12-09T17:30:00+00:00",
-    "prior_daily_mean_cfs": 339.0,
+    "lon": -122.092613481488,
+    "lat": 47.1395462841882,
+    "latest_cfs": 442.0,
+    "latest_time": "2026-12-10T06:45:00+00:00",
+    "prior_daily_mean_cfs": 125.0,
     "prior_daily_date": "2026-12-08",
-    "rise_cfs": 583.0,
-    "rise_ratio": 2.72
+    "rise_cfs": 317.0,
+    "rise_ratio": 3.536
    },
    {
-    "id": "USGS-01325000",
+    "id": "USGS-12043300",
     "name": null,
-    "lon": -73.86722222222221,
-    "lat": 43.31136111111111,
-    "latest_cfs": 4080.0,
-    "latest_time": "2026-12-09T17:30:00+00:00",
-    "prior_daily_mean_cfs": 1530.0,
+    "lon": -124.383832835962,
+    "lat": 48.2414641646246,
+    "latest_cfs": 5900.0,
+    "latest_time": "2026-12-10T06:30:00+00:00",
+    "prior_daily_mean_cfs": 1710.0,
     "prior_daily_date": "2026-12-08",
-    "rise_cfs": 2550.0,
-    "rise_ratio": 2.667
+    "rise_cfs": 4190.0,
+    "rise_ratio": 3.45
    }
   ]
  },
