@@ -5690,7 +5690,42 @@
     "path": "geosentinel/data/benton_county_ar_nwr_official.json",
     "same_fips": "005007"
   },
-  "benton_county_ar_alerts": [],
+  "benton_county_ar_alerts": [
+    {
+      "id": "nws:urn:oid:2.49.0.1.840.0.477923afa5aff36159a537362848a2f855ee1814.001.1",
+      "title": "Wind Advisory: Benton; Carroll; Washington; Madison; Nowata; Craig; Ottawa; Rogers; Mayes; Delaware",
+      "event": "Wind Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "headline": "Wind Advisory issued December 11 at 10:29AM CST until December 12 at 12:00PM CST by NWS Tulsa OK",
+      "expires": "2026-12-12T01:00:00-06:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.477923afa5aff36159a537362848a2f855ee1814.001.1",
+      "same": [
+        "005007",
+        "005015",
+        "005143",
+        "005087",
+        "040105",
+        "040035",
+        "040115",
+        "040131",
+        "040097",
+        "040041"
+      ],
+      "ugc": [
+        "ARZ001",
+        "ARZ002",
+        "ARZ010",
+        "ARZ011",
+        "OKZ056",
+        "OKZ057",
+        "OKZ058",
+        "OKZ061",
+        "OKZ062",
+        "OKZ063"
+      ]
+    }
+  ],
   "summary": {
     "ok": true,
     "used_in_index": false,
@@ -5722,7 +5757,7 @@
     "benton_same": "005007",
     "benton_nwr_transmitters": 3,
     "nwr_frequency_discrepancy": true,
-    "benton_alert_count": 0,
+    "benton_alert_count": 1,
     "national_calling": [
       "VCALL10",
       "UCALL40",
