@@ -5692,14 +5692,14 @@
   },
   "benton_county_ar_alerts": [
     {
-      "id": "nws:urn:oid:2.49.0.1.840.0.477923afa5aff36159a537362848a2f855ee1814.001.1",
+      "id": "nws:urn:oid:2.49.0.1.840.0.ee7922dcab1022116407b9b50046d1af6b9fb267.002.1",
       "title": "Wind Advisory: Benton; Carroll; Washington; Madison; Nowata; Craig; Ottawa; Rogers; Mayes; Delaware",
       "event": "Wind Advisory",
       "severity": "Moderate",
       "urgency": "Expected",
-      "headline": "Wind Advisory issued December 11 at 10:29AM CST until December 12 at 12:00PM CST by NWS Tulsa OK",
-      "expires": "2026-12-12T01:00:00-06:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.477923afa5aff36159a537362848a2f855ee1814.001.1",
+      "headline": "Wind Advisory issued December 11 at 10:44PM CST until December 12 at 12:00PM CST by NWS Tulsa OK",
+      "expires": "2026-12-12T12:00:00-06:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ee7922dcab1022116407b9b50046d1af6b9fb267.002.1",
       "same": [
         "005007",
         "005015",
