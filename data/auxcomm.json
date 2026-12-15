@@ -5690,48 +5690,7 @@
     "path": "geosentinel/data/benton_county_ar_nwr_official.json",
     "same_fips": "005007"
   },
-  "benton_county_ar_alerts": [
-    {
-      "id": "nws:urn:oid:2.49.0.1.840.0.82740647733065f91957e10487e3d41111250f27.002.1",
-      "title": "Winter Weather Advisory: Benton; Carroll; Washington; Madison; Ottawa; Mayes; Delaware; Okfuskee; Okmulgee; Wagoner; Cherokee; Adair; Muskogee",
-      "event": "Winter Weather Advisory",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "headline": "Winter Weather Advisory issued December 13 at 4:38PM CST until December 14 at 6:00PM CST by NWS Tulsa OK",
-      "expires": "2026-12-14T12:00:00-06:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.82740647733065f91957e10487e3d41111250f27.002.1",
-      "same": [
-        "005007",
-        "005015",
-        "005143",
-        "005087",
-        "040115",
-        "040097",
-        "040041",
-        "040107",
-        "040111",
-        "040145",
-        "040021",
-        "040001",
-        "040101"
-      ],
-      "ugc": [
-        "ARZ001",
-        "ARZ002",
-        "ARZ010",
-        "ARZ011",
-        "OKZ058",
-        "OKZ062",
-        "OKZ063",
-        "OKZ065",
-        "OKZ066",
-        "OKZ067",
-        "OKZ068",
-        "OKZ069",
-        "OKZ070"
-      ]
-    }
-  ],
+  "benton_county_ar_alerts": [],
   "summary": {
     "ok": true,
     "used_in_index": false,
@@ -5763,7 +5722,7 @@
     "benton_same": "005007",
     "benton_nwr_transmitters": 3,
     "nwr_frequency_discrepancy": true,
-    "benton_alert_count": 1,
+    "benton_alert_count": 0,
     "national_calling": [
       "VCALL10",
       "UCALL40",
