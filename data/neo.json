@@ -3,7 +3,7 @@
   "degraded": false,
   "used_in_index": false,
   "label": "official CNEOS catalog context, not a forecast; not used in the hazard index",
-  "collected_at": "2026-12-17T17:55:40Z",
+  "collected_at": "2026-12-17T22:02:48Z",
   "home": {
     "name": "Rogers, AR",
     "lat": 36.332,
@@ -28,13 +28,13 @@
     "api": "https://ssd-api.jpl.nasa.gov/cad.api",
     "cneos": "https://cneos.jpl.nasa.gov/ca/",
     "signature": {
-      "version": "1.5",
-      "source": "NASA/JPL SBDB Close Approach Data API"
+      "source": "NASA/JPL SBDB Close Approach Data API",
+      "version": "1.5"
     },
     "window_days": 60,
     "dist_max_au": 0.05,
-    "count": 38,
-    "reported_count": 38,
+    "count": 39,
+    "reported_count": 39,
     "items": [
       {
         "des": "2026 YC",
@@ -137,6 +137,23 @@
         "diameter_source": "h_albedo_0.14",
         "diameter_km_albedo_0.05": 0.09303363259642872,
         "diameter_km_albedo_0.25": 0.041605905335870975
+      },
+      {
+        "des": "2026 XC10",
+        "name": "(2026 XC10)",
+        "time_utc": "2026-12-19T14:16:00Z",
+        "time_ct": "2026-12-19 08:16 CT",
+        "dist_au": 0.0141980364438147,
+        "dist_ld": 5.525483923297812,
+        "dist_min_au": 0.014171145401311,
+        "v_rel_km_s": 7.27041943585953,
+        "v_inf_km_s": 7.2445612767858,
+        "h": 26.833,
+        "diameter_km": 0.015270770949681468,
+        "diameter_sigma_km": null,
+        "diameter_source": "h_albedo_0.14",
+        "diameter_km_albedo_0.05": 0.02555288725591258,
+        "diameter_km_albedo_0.25": 0.011427598585121717
       },
       {
         "des": "2026 XW2",
@@ -690,10 +707,10 @@
     "api": "https://ssd-api.jpl.nasa.gov/sentry.api",
     "cneos": "https://cneos.jpl.nasa.gov/sentry/",
     "signature": {
-      "version": "2.0",
-      "source": "NASA/JPL Sentry Data API"
+      "source": "NASA/JPL Sentry Data API",
+      "version": "2.0"
     },
-    "catalog_count": 2279,
+    "catalog_count": 2278,
     "count": 15,
     "items": [
       {
@@ -789,20 +806,20 @@
       {
         "des": "2026 XQ5",
         "name": "(2026 XQ5)",
-        "ip": 0.0059393536918,
-        "ps_cum": -2.8,
-        "ps_max": -2.8,
+        "ip": 0.00526066269,
+        "ps_cum": -2.87,
+        "ps_max": -2.87,
         "ts_max": 0.0,
-        "n_imp": 36,
-        "year_range": "2033-2094",
+        "n_imp": 27,
+        "year_range": "2033-2116",
         "last_obs": "2026-12-08",
-        "v_inf_km_s": 6.6304468834792,
-        "h": 27.62,
+        "v_inf_km_s": 6.63052685331932,
+        "h": 27.65,
         "diameter_km": 0.01,
         "diameter_sigma_km": null,
         "diameter_source": "jpl",
-        "diameter_km_albedo_0.05": 0.017784431162503195,
-        "diameter_km_albedo_0.25": 0.00795343940410455
+        "diameter_km_albedo_0.05": 0.01754041961919735,
+        "diameter_km_albedo_0.25": 0.00784431412447925
       },
       {
         "des": "2010 RF12",
