@@ -3,7 +3,7 @@
   "degraded": false,
   "used_in_index": false,
   "label": "official CNEOS catalog context, not a forecast; not used in the hazard index",
-  "collected_at": "2026-12-21T19:51:12Z",
+  "collected_at": "2026-12-22T02:09:12Z",
   "home": {
     "name": "Rogers, AR",
     "lat": 36.332,
@@ -33,43 +33,9 @@
     },
     "window_days": 60,
     "dist_max_au": 0.05,
-    "count": 37,
-    "reported_count": 37,
+    "count": 35,
+    "reported_count": 35,
     "items": [
-      {
-        "des": "2026 YF",
-        "name": "(2026 YF)",
-        "time_utc": "2026-12-21T09:21:00Z",
-        "time_ct": "2026-12-21 03:21 CT",
-        "dist_au": 0.0214496434784237,
-        "dist_ld": 8.347609239454544,
-        "dist_min_au": 0.0213211369589545,
-        "v_rel_km_s": 9.37511894556138,
-        "v_inf_km_s": 9.36185958088241,
-        "h": 27.44,
-        "diameter_km": 0.01154678190879865,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.019321461716397325,
-        "diameter_km_albedo_0.25": 0.008640820364504836
-      },
-      {
-        "des": "2026 YV",
-        "name": "(2026 YV)",
-        "time_utc": "2026-12-21T10:02:00Z",
-        "time_ct": "2026-12-21 04:02 CT",
-        "dist_au": 0.00681707342884292,
-        "dist_ld": 2.6530168297618335,
-        "dist_min_au": 0.00680044880567803,
-        "v_rel_km_s": 8.83720824536672,
-        "v_inf_km_s": 8.79286880880074,
-        "h": 23.934,
-        "diameter_km": 0.05803112141362364,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.09710463916344904,
-        "diameter_km_albedo_0.25": 0.04342651482001207
-      },
       {
         "des": "2026 XB3",
         "name": "(2026 XB3)",
@@ -673,8 +639,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/sentry.api",
     "cneos": "https://cneos.jpl.nasa.gov/sentry/",
     "signature": {
-      "source": "NASA/JPL Sentry Data API",
-      "version": "2.0"
+      "version": "2.0",
+      "source": "NASA/JPL Sentry Data API"
     },
     "catalog_count": 2283,
     "count": 15,
