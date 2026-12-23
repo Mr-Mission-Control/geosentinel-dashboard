@@ -3,7 +3,7 @@
   "degraded": false,
   "used_in_index": false,
   "label": "official CNEOS catalog context, not a forecast; not used in the hazard index",
-  "collected_at": "2026-12-23T05:55:58Z",
+  "collected_at": "2026-12-23T13:49:43Z",
   "home": {
     "name": "Rogers, AR",
     "lat": 36.332,
@@ -28,8 +28,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/cad.api",
     "cneos": "https://cneos.jpl.nasa.gov/ca/",
     "signature": {
-      "source": "NASA/JPL SBDB Close Approach Data API",
-      "version": "1.5"
+      "version": "1.5",
+      "source": "NASA/JPL SBDB Close Approach Data API"
     },
     "window_days": 60,
     "dist_max_au": 0.05,
@@ -328,19 +328,19 @@
       {
         "des": "2026 YM",
         "name": "(2026 YM)",
-        "time_utc": "2027-01-04T17:53:00Z",
-        "time_ct": "2027-01-04 11:53 CT",
-        "dist_au": 0.0444748056177254,
-        "dist_ld": 17.308366857981575,
-        "dist_min_au": 0.043438324573463,
-        "v_rel_km_s": 7.01824658034184,
-        "v_inf_km_s": 7.00970508254642,
-        "h": 25.483,
-        "diameter_km": 0.02843550615232683,
+        "time_utc": "2027-01-04T23:33:00Z",
+        "time_ct": "2027-01-04 17:33 CT",
+        "dist_au": 0.0452724405848003,
+        "dist_ld": 17.618784372732538,
+        "dist_min_au": 0.0450205494147059,
+        "v_rel_km_s": 6.83853353515033,
+        "v_inf_km_s": 6.82992183289254,
+        "h": 25.529,
+        "diameter_km": 0.027839470004012087,
         "diameter_sigma_km": null,
         "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.04758170266383127,
-        "diameter_km_albedo_0.25": 0.02127918432830191
+        "diameter_km_albedo_0.05": 0.04658434342450271,
+        "diameter_km_albedo_0.25": 0.02083315171687668
       },
       {
         "des": "2023 FP1",
@@ -907,8 +907,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/fireball.api",
     "cneos": "https://cneos.jpl.nasa.gov/fireballs/",
     "signature": {
-      "source": "NASA/JPL Fireball Data API",
-      "version": "1.2"
+      "version": "1.2",
+      "source": "NASA/JPL Fireball Data API"
     },
     "count": 15,
     "reported_count": "15",
