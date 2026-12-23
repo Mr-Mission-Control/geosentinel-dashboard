@@ -3,7 +3,7 @@
   "degraded": false,
   "used_in_index": false,
   "label": "official CNEOS catalog context, not a forecast; not used in the hazard index",
-  "collected_at": "2026-12-22T23:02:45Z",
+  "collected_at": "2026-12-23T05:55:58Z",
   "home": {
     "name": "Rogers, AR",
     "lat": 36.332,
@@ -33,26 +33,9 @@
     },
     "window_days": 60,
     "dist_max_au": 0.05,
-    "count": 35,
-    "reported_count": 35,
+    "count": 34,
+    "reported_count": 34,
     "items": [
-      {
-        "des": "2026 XB3",
-        "name": "(2026 XB3)",
-        "time_utc": "2026-12-22T14:56:00Z",
-        "time_ct": "2026-12-22 08:56 CT",
-        "dist_au": 0.0474109241135815,
-        "dist_ld": 18.451023140767628,
-        "dist_min_au": 0.0467627479439005,
-        "v_rel_km_s": 11.2310086124034,
-        "v_inf_km_s": 11.2260035216299,
-        "h": 25.387,
-        "diameter_km": 0.029720832019012208,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.04973246421128311,
-        "diameter_km_albedo_0.25": 0.022241034133000902
-      },
       {
         "des": "2026 XW4",
         "name": "(2026 XW4)",
@@ -639,8 +622,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/sentry.api",
     "cneos": "https://cneos.jpl.nasa.gov/sentry/",
     "signature": {
-      "version": "2.0",
-      "source": "NASA/JPL Sentry Data API"
+      "source": "NASA/JPL Sentry Data API",
+      "version": "2.0"
     },
     "catalog_count": 2284,
     "count": 15,
@@ -924,8 +907,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/fireball.api",
     "cneos": "https://cneos.jpl.nasa.gov/fireballs/",
     "signature": {
-      "version": "1.2",
-      "source": "NASA/JPL Fireball Data API"
+      "source": "NASA/JPL Fireball Data API",
+      "version": "1.2"
     },
     "count": 15,
     "reported_count": "15",
