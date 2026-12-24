@@ -3,7 +3,7 @@
   "degraded": false,
   "used_in_index": false,
   "label": "official CNEOS catalog context, not a forecast; not used in the hazard index",
-  "collected_at": "2026-12-24T06:08:30Z",
+  "collected_at": "2026-12-24T13:52:06Z",
   "home": {
     "name": "Rogers, AR",
     "lat": 36.332,
@@ -90,19 +90,19 @@
       {
         "des": "2026 YE1",
         "name": "(2026 YE1)",
-        "time_utc": "2026-12-26T05:35:00Z",
-        "time_ct": "2026-12-25 23:35 CT",
-        "dist_au": 0.0479432413638647,
-        "dist_ld": 18.658186322815613,
-        "dist_min_au": 0.0476792299298909,
-        "v_rel_km_s": 4.84317313000903,
-        "v_inf_km_s": 4.83168444348766,
-        "h": 25.559,
-        "diameter_km": 0.02745749815580254,
+        "time_utc": "2026-12-26T04:50:00Z",
+        "time_ct": "2026-12-25 22:50 CT",
+        "dist_au": 0.0479754834330064,
+        "dist_ld": 18.6707340462562,
+        "dist_min_au": 0.0477459844157241,
+        "v_rel_km_s": 4.83579931231814,
+        "v_inf_km_s": 4.82430080766686,
+        "h": 25.698,
+        "diameter_km": 0.025754964945203747,
         "diameter_sigma_km": null,
         "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.04594518227118617,
-        "diameter_km_albedo_0.25": 0.02054731015939809
+        "diameter_km_albedo_0.05": 0.04309629930887671,
+        "diameter_km_albedo_0.25": 0.019273250966665104
       },
       {
         "des": "2021 PF7",
@@ -574,7 +574,7 @@
       "source": "NASA/JPL Sentry Data API",
       "version": "2.0"
     },
-    "catalog_count": 2282,
+    "catalog_count": 2281,
     "count": 15,
     "items": [
       {
@@ -856,8 +856,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/fireball.api",
     "cneos": "https://cneos.jpl.nasa.gov/fireballs/",
     "signature": {
-      "source": "NASA/JPL Fireball Data API",
-      "version": "1.2"
+      "version": "1.2",
+      "source": "NASA/JPL Fireball Data API"
     },
     "count": 15,
     "reported_count": "15",
