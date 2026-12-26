@@ -3,7 +3,7 @@
   "degraded": false,
   "used_in_index": false,
   "label": "official CNEOS catalog context, not a forecast; not used in the hazard index",
-  "collected_at": "2026-12-25T23:58:28Z",
+  "collected_at": "2026-12-26T05:48:33Z",
   "home": {
     "name": "Rogers, AR",
     "lat": 36.332,
@@ -36,23 +36,6 @@
     "count": 30,
     "reported_count": 30,
     "items": [
-      {
-        "des": "2026 XF3",
-        "name": "(2026 XF3)",
-        "time_utc": "2026-12-25T19:07:00Z",
-        "time_ct": "2026-12-25 13:07 CT",
-        "dist_au": 0.0349636635464721,
-        "dist_ld": 13.606892867906963,
-        "dist_min_au": 0.0346240491786985,
-        "v_rel_km_s": 6.21767809142187,
-        "v_inf_km_s": 6.20540946693531,
-        "h": 26.107,
-        "diameter_km": 0.0213334435550821,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.035697678901716386,
-        "diameter_km_albedo_0.25": 0.015964487332639575
-      },
       {
         "des": "2026 YE1",
         "name": "(2026 YE1)",
@@ -545,6 +528,23 @@
         "diameter_source": "h_albedo_0.14",
         "diameter_km_albedo_0.05": 0.007015198735304519,
         "diameter_km_albedo_0.25": 0.0031372922495622917
+      },
+      {
+        "des": "2023 DD2",
+        "name": "(2023 DD2)",
+        "time_utc": "2027-02-23T01:24:00Z",
+        "time_ct": "2027-02-22 19:24 CT",
+        "dist_au": 0.041726499466913,
+        "dist_ld": 16.238801956334207,
+        "dist_min_au": 0.0375392882062007,
+        "v_rel_km_s": 5.5811226128377,
+        "v_inf_km_s": 5.56966946986489,
+        "h": 25.34,
+        "diameter_km": 0.030371130864109745,
+        "diameter_sigma_km": null,
+        "diameter_source": "h_albedo_0.14",
+        "diameter_km_albedo_0.05": 0.05082062230927188,
+        "diameter_km_albedo_0.25": 0.022727673228474854
       }
     ]
   },
@@ -839,8 +839,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/fireball.api",
     "cneos": "https://cneos.jpl.nasa.gov/fireballs/",
     "signature": {
-      "source": "NASA/JPL Fireball Data API",
-      "version": "1.2"
+      "version": "1.2",
+      "source": "NASA/JPL Fireball Data API"
     },
     "count": 15,
     "reported_count": "15",
