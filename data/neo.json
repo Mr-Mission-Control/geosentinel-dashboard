@@ -3,7 +3,7 @@
   "degraded": false,
   "used_in_index": false,
   "label": "official CNEOS catalog context, not a forecast; not used in the hazard index",
-  "collected_at": "2026-12-27T18:53:05Z",
+  "collected_at": "2026-12-27T23:49:45Z",
   "home": {
     "name": "Rogers, AR",
     "lat": 36.332,
@@ -28,8 +28,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/cad.api",
     "cneos": "https://cneos.jpl.nasa.gov/ca/",
     "signature": {
-      "source": "NASA/JPL SBDB Close Approach Data API",
-      "version": "1.5"
+      "version": "1.5",
+      "source": "NASA/JPL SBDB Close Approach Data API"
     },
     "window_days": 60,
     "dist_max_au": 0.05,
@@ -537,8 +537,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/sentry.api",
     "cneos": "https://cneos.jpl.nasa.gov/sentry/",
     "signature": {
-      "source": "NASA/JPL Sentry Data API",
-      "version": "2.0"
+      "version": "2.0",
+      "source": "NASA/JPL Sentry Data API"
     },
     "catalog_count": 2283,
     "count": 15,
