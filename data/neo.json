@@ -3,7 +3,7 @@
   "degraded": false,
   "used_in_index": false,
   "label": "official CNEOS catalog context, not a forecast; not used in the hazard index",
-  "collected_at": "2026-12-27T23:49:45Z",
+  "collected_at": "2026-12-28T06:18:41Z",
   "home": {
     "name": "Rogers, AR",
     "lat": 36.332,
@@ -28,48 +28,14 @@
     "api": "https://ssd-api.jpl.nasa.gov/cad.api",
     "cneos": "https://cneos.jpl.nasa.gov/ca/",
     "signature": {
-      "version": "1.5",
-      "source": "NASA/JPL SBDB Close Approach Data API"
+      "source": "NASA/JPL SBDB Close Approach Data API",
+      "version": "1.5"
     },
     "window_days": 60,
     "dist_max_au": 0.05,
-    "count": 29,
-    "reported_count": 29,
+    "count": 28,
+    "reported_count": 28,
     "items": [
-      {
-        "des": "2026 YP",
-        "name": "(2026 YP)",
-        "time_utc": "2026-12-27T10:04:00Z",
-        "time_ct": "2026-12-27 04:04 CT",
-        "dist_au": 0.00362941109249828,
-        "dist_ld": 1.4124666267760233,
-        "dist_min_au": 0.0036177788070536,
-        "v_rel_km_s": 2.32181868883949,
-        "v_inf_km_s": 1.98054818875487,
-        "h": 29.436,
-        "diameter_km": 0.004605332201485237,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.007706194723785742,
-        "diameter_km_albedo_0.25": 0.0034463150500470266
-      },
-      {
-        "des": "2026 YD",
-        "name": "(2026 YD)",
-        "time_utc": "2026-12-27T13:57:00Z",
-        "time_ct": "2026-12-27 07:57 CT",
-        "dist_au": 0.0349370316332172,
-        "dist_ld": 13.596528462299261,
-        "dist_min_au": 0.0347373190667447,
-        "v_rel_km_s": 8.22871399878724,
-        "v_inf_km_s": 8.21944059500612,
-        "h": 25.691,
-        "diameter_km": 0.025838123106004515,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.0432354495269209,
-        "diameter_km_albedo_0.25": 0.01933548083599125
-      },
       {
         "des": "2024 XH2",
         "name": "(2024 XH2)",
@@ -103,6 +69,23 @@
         "diameter_source": "h_albedo_0.14",
         "diameter_km_albedo_0.05": 0.038729329538325336,
         "diameter_km_albedo_0.25": 0.0173202827141372
+      },
+      {
+        "des": "2026 YS2",
+        "name": "(2026 YS2)",
+        "time_utc": "2026-12-28T20:02:00Z",
+        "time_ct": "2026-12-28 14:02 CT",
+        "dist_au": 0.0336963730653779,
+        "dist_ld": 13.113698389420826,
+        "dist_min_au": 0.0334525090619739,
+        "v_rel_km_s": 12.502302643456,
+        "v_inf_km_s": 12.4959763536357,
+        "h": 22.921,
+        "diameter_km": 0.09252539825679518,
+        "diameter_sigma_km": null,
+        "diameter_source": "h_albedo_0.14",
+        "diameter_km_albedo_0.05": 0.15482460432121234,
+        "diameter_km_albedo_0.25": 0.0692396679703477
       },
       {
         "des": "2026 YS1",
@@ -540,7 +523,7 @@
       "version": "2.0",
       "source": "NASA/JPL Sentry Data API"
     },
-    "catalog_count": 2283,
+    "catalog_count": 2284,
     "count": 15,
     "items": [
       {
@@ -822,8 +805,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/fireball.api",
     "cneos": "https://cneos.jpl.nasa.gov/fireballs/",
     "signature": {
-      "version": "1.2",
-      "source": "NASA/JPL Fireball Data API"
+      "source": "NASA/JPL Fireball Data API",
+      "version": "1.2"
     },
     "count": 15,
     "reported_count": "15",
