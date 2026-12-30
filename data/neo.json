@@ -3,7 +3,7 @@
   "degraded": false,
   "used_in_index": false,
   "label": "official CNEOS catalog context, not a forecast; not used in the hazard index",
-  "collected_at": "2026-12-29T23:33:08Z",
+  "collected_at": "2026-12-30T06:13:02Z",
   "home": {
     "name": "Rogers, AR",
     "lat": 36.332,
@@ -33,60 +33,9 @@
     },
     "window_days": 60,
     "dist_max_au": 0.05,
-    "count": 32,
-    "reported_count": 32,
+    "count": 29,
+    "reported_count": 29,
     "items": [
-      {
-        "des": "2026 YW2",
-        "name": "(2026 YW2)",
-        "time_utc": "2026-12-29T06:31:00Z",
-        "time_ct": "2026-12-29 00:31 CT",
-        "dist_au": 0.0445254049248422,
-        "dist_ld": 17.328058711788987,
-        "dist_min_au": 0.0440449232447012,
-        "v_rel_km_s": 14.0776502240639,
-        "v_inf_km_s": 14.0733987464907,
-        "h": 25.638,
-        "diameter_km": 0.02647652372134542,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.04430369807846188,
-        "diameter_km_albedo_0.25": 0.019813216111613515
-      },
-      {
-        "des": "2026 YS1",
-        "name": "(2026 YS1)",
-        "time_utc": "2026-12-29T08:36:00Z",
-        "time_ct": "2026-12-29 02:36 CT",
-        "dist_au": 0.049151699268413,
-        "dist_ld": 19.128484786267773,
-        "dist_min_au": 0.0485721047077746,
-        "v_rel_km_s": 11.9043200991385,
-        "v_inf_km_s": 11.8997654774195,
-        "h": 25.358,
-        "diameter_km": 0.030120415819153937,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.05040109579694145,
-        "diameter_km_albedo_0.25": 0.022540055268488002
-      },
-      {
-        "des": "2026 YP2",
-        "name": "(2026 YP2)",
-        "time_utc": "2026-12-29T12:24:00Z",
-        "time_ct": "2026-12-29 06:24 CT",
-        "dist_au": 0.00277239651617941,
-        "dist_ld": 1.0789402069628975,
-        "dist_min_au": 0.00276783082113831,
-        "v_rel_km_s": 14.6359353695507,
-        "v_inf_km_s": 14.5701220079793,
-        "h": 27.354,
-        "diameter_km": 0.012013262395505552,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.02010203286916898,
-        "diameter_km_albedo_0.25": 0.008989902396279394
-      },
       {
         "des": "2026 XO9",
         "name": "(2026 XO9)",
@@ -588,10 +537,10 @@
     "api": "https://ssd-api.jpl.nasa.gov/sentry.api",
     "cneos": "https://cneos.jpl.nasa.gov/sentry/",
     "signature": {
-      "version": "2.0",
-      "source": "NASA/JPL Sentry Data API"
+      "source": "NASA/JPL Sentry Data API",
+      "version": "2.0"
     },
-    "catalog_count": 2283,
+    "catalog_count": 2284,
     "count": 15,
     "items": [
       {
@@ -873,8 +822,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/fireball.api",
     "cneos": "https://cneos.jpl.nasa.gov/fireballs/",
     "signature": {
-      "version": "1.2",
-      "source": "NASA/JPL Fireball Data API"
+      "source": "NASA/JPL Fireball Data API",
+      "version": "1.2"
     },
     "count": 15,
     "reported_count": "15",
