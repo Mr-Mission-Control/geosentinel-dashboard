@@ -3,7 +3,7 @@
   "degraded": false,
   "used_in_index": false,
   "label": "official CNEOS catalog context, not a forecast; not used in the hazard index",
-  "collected_at": "2026-12-30T20:47:41Z",
+  "collected_at": "2026-12-31T02:38:19Z",
   "home": {
     "name": "Rogers, AR",
     "lat": 36.332,
@@ -33,60 +33,9 @@
     },
     "window_days": 60,
     "dist_max_au": 0.05,
-    "count": 29,
-    "reported_count": 29,
+    "count": 26,
+    "reported_count": 26,
     "items": [
-      {
-        "des": "2026 XO9",
-        "name": "(2026 XO9)",
-        "time_utc": "2026-12-30T05:39:00Z",
-        "time_ct": "2026-12-29 23:39 CT",
-        "dist_au": 0.0192732448711856,
-        "dist_ld": 7.500614969326382,
-        "dist_min_au": 0.0190615526928593,
-        "v_rel_km_s": 10.4537792319529,
-        "v_inf_km_s": 10.4405462061754,
-        "h": 24.667,
-        "diameter_km": 0.041405779316481456,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.0692851208431829,
-        "diameter_km_albedo_0.25": 0.030985248006928905
-      },
-      {
-        "des": "2026 YA3",
-        "name": "(2026 YA3)",
-        "time_utc": "2026-12-30T07:07:00Z",
-        "time_ct": "2026-12-30 01:07 CT",
-        "dist_au": 0.00453185491431042,
-        "dist_ld": 1.7636728551044998,
-        "dist_min_au": 0.00451982482833795,
-        "v_rel_km_s": 9.64830240923447,
-        "v_inf_km_s": 9.58717113159977,
-        "h": 27.386,
-        "diameter_km": 0.011837526468947302,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.019807970419214546,
-        "diameter_km_albedo_0.25": 0.008858393670733745
-      },
-      {
-        "des": "2017 YL5",
-        "name": "(2017 YL5)",
-        "time_utc": "2026-12-30T08:48:00Z",
-        "time_ct": "2026-12-30 02:48 CT",
-        "dist_au": 0.00979202192044949,
-        "dist_ld": 3.81078467520023,
-        "dist_min_au": 0.00979139088654815,
-        "v_rel_km_s": 20.7436469296676,
-        "v_inf_km_s": 20.7305251648361,
-        "h": 23.8,
-        "diameter_km": 0.06172498074173489,
-        "diameter_sigma_km": null,
-        "diameter_source": "h_albedo_0.14",
-        "diameter_km_albedo_0.05": 0.10328564805039044,
-        "diameter_km_albedo_0.25": 0.04619074602815833
-      },
       {
         "des": "2026 XM6",
         "name": "(2026 XM6)",
@@ -537,8 +486,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/sentry.api",
     "cneos": "https://cneos.jpl.nasa.gov/sentry/",
     "signature": {
-      "version": "2.0",
-      "source": "NASA/JPL Sentry Data API"
+      "source": "NASA/JPL Sentry Data API",
+      "version": "2.0"
     },
     "catalog_count": 2284,
     "count": 15,
@@ -822,8 +771,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/fireball.api",
     "cneos": "https://cneos.jpl.nasa.gov/fireballs/",
     "signature": {
-      "source": "NASA/JPL Fireball Data API",
-      "version": "1.2"
+      "version": "1.2",
+      "source": "NASA/JPL Fireball Data API"
     },
     "count": 15,
     "reported_count": "15",
