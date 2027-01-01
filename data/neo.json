@@ -3,7 +3,7 @@
   "degraded": false,
   "used_in_index": false,
   "label": "official CNEOS catalog context, not a forecast; not used in the hazard index",
-  "collected_at": "2026-12-31T19:51:52Z",
+  "collected_at": "2027-01-01T01:24:57Z",
   "home": {
     "name": "Rogers, AR",
     "lat": 36.332,
@@ -33,8 +33,8 @@
     },
     "window_days": 60,
     "dist_max_au": 0.05,
-    "count": 28,
-    "reported_count": 28,
+    "count": 31,
+    "reported_count": 31,
     "items": [
       {
         "des": "2026 YM3",
@@ -52,6 +52,23 @@
         "diameter_source": "h_albedo_0.14",
         "diameter_km_albedo_0.05": 0.01245202485170685,
         "diameter_km_albedo_0.25": 0.005568714805186651
+      },
+      {
+        "des": "2026 YT3",
+        "name": "(2026 YT3)",
+        "time_utc": "2027-01-02T09:59:00Z",
+        "time_ct": "2027-01-02 03:59 CT",
+        "dist_au": 0.0186739694731761,
+        "dist_ld": 7.267393524203811,
+        "dist_min_au": 0.0186334177771169,
+        "v_rel_km_s": 6.00728865697161,
+        "v_inf_km_s": 5.98348967755304,
+        "h": 26.689,
+        "diameter_km": 0.016317775849195,
+        "diameter_sigma_km": null,
+        "diameter_source": "h_albedo_0.14",
+        "diameter_km_albedo_0.05": 0.027304861549929175,
+        "diameter_km_albedo_0.25": 0.01221110530837238
       },
       {
         "des": "2026 XM6",
@@ -137,6 +154,23 @@
         "diameter_source": "h_albedo_0.14",
         "diameter_km_albedo_0.05": 0.029109850750980826,
         "diameter_km_albedo_0.25": 0.013018321018813285
+      },
+      {
+        "des": "2026 YS3",
+        "name": "(2026 YS3)",
+        "time_utc": "2027-01-05T06:01:00Z",
+        "time_ct": "2027-01-05 00:01 CT",
+        "dist_au": 0.00844019388142271,
+        "dist_ld": 3.284690512372543,
+        "dist_min_au": 0.00840538633657531,
+        "v_rel_km_s": 3.83185877038473,
+        "v_inf_km_s": 3.74856811755524,
+        "h": 27.344,
+        "diameter_km": 0.01206871309528253,
+        "diameter_sigma_km": null,
+        "diameter_source": "h_albedo_0.14",
+        "diameter_km_albedo_0.05": 0.020194819637062458,
+        "diameter_km_albedo_0.25": 0.009031397900363856
       },
       {
         "des": "2026 YK3",
@@ -511,6 +545,23 @@
         "diameter_source": "h_albedo_0.14",
         "diameter_km_albedo_0.05": 0.01986277754808318,
         "diameter_km_albedo_0.25": 0.008882904163894118
+      },
+      {
+        "des": "2017 DS37",
+        "name": "(2017 DS37)",
+        "time_utc": "2027-03-01T17:31:00Z",
+        "time_ct": "2027-03-01 11:31 CT",
+        "dist_au": 0.0266723290282994,
+        "dist_ld": 10.380134311247112,
+        "dist_min_au": 0.0227065186387643,
+        "v_rel_km_s": 5.92089774236819,
+        "v_inf_km_s": 5.90400174026834,
+        "h": 27.3,
+        "diameter_km": 0.012315752796616342,
+        "diameter_sigma_km": null,
+        "diameter_source": "h_albedo_0.14",
+        "diameter_km_albedo_0.05": 0.020608196123208286,
+        "diameter_km_albedo_0.25": 0.009216265485028272
       }
     ]
   },
@@ -523,7 +574,7 @@
       "source": "NASA/JPL Sentry Data API",
       "version": "2.0"
     },
-    "catalog_count": 2285,
+    "catalog_count": 2286,
     "count": 15,
     "items": [
       {
@@ -805,8 +856,8 @@
     "api": "https://ssd-api.jpl.nasa.gov/fireball.api",
     "cneos": "https://cneos.jpl.nasa.gov/fireballs/",
     "signature": {
-      "version": "1.2",
-      "source": "NASA/JPL Fireball Data API"
+      "source": "NASA/JPL Fireball Data API",
+      "version": "1.2"
     },
     "count": 15,
     "reported_count": "15",
